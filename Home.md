@@ -1,4 +1,4 @@
-#Health Gateway Release Notes
+# Health Gateway Release Notes
 
 **January 23, 2020 - v1.1.2 - Fixed Drug Loader Programs**
 - Implemented fixes for federal and provincial drug loader programs 
