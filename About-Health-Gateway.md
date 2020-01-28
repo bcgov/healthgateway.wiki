@@ -21,7 +21,4 @@
 - BC Services Card used for sign-on, meeting the standard for Level 3 Identity Assurance (In-person/Virtual Identity Proofing and 2-Factor Authentication). 
 
 Learn more about the BC Developers Exchange below: 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4HnY7oIvnTI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
-
+[![BC Dev Exchange Delivery Model](http://img.youtube.com/vi/4HnY7oIvnTI/0.jpg)](http://www.youtube.com/watch?v= 4HnY7oIvnTI "BC Developers Exchange: shifting the delivery model for government services")
