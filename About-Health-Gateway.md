@@ -20,4 +20,5 @@
 - Launched minimum viable product, providing group of patient partners with access to their medication dispense history over the last 14 months. 
 - BC Services Card used for sign-on, meeting the standard for Level 3 Identity Assurance (In-person/Virtual Identity Proofing and 2-Factor Authentication). 
 
-[Learn more about the BC Developers Exchange](http://www.youtube.com/watch?v= 4HnY7oIvnTI)
+Learn more about the BC Developers Exchange
+[![Watch the video](https://img.youtube.com/vi/4HnY7oIvnTI/0.jpg)](http://www.youtube.com/watch?v=4HnY7oIvnTI)
