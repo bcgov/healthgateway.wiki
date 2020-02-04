@@ -1,6 +1,12 @@
 # Health Gateway Release Notes
 
-**January 23, 2020 - v1.1.2 - Fixed Drug Loader Programs**
+**February 4, 2020 - v1.1.2.4 - Queuing and Inviting More Users, Education Links and Info, Administration**
+- Users will receive a confirmation email after joining the beta wait list
+- Email removal feature is now more prominent in the user profile 
+- HealthLink card directs users to HealthLink BC and 811 Service
+- Administration module created to provide access to job scheduler and manage the wait list
+
+**January 23, 2020 - v1.1.2.1 - Fixed Drug Loader Programs**
 - Implemented fixes for federal and provincial drug loader programs 
  
 **January 21, 2020 – v1.1.1 – Filter, User Profile, Beta User Queuing**
