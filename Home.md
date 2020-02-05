@@ -1,5 +1,8 @@
 # Health Gateway Release Notes
 
+**February 5, 2020 - v1.1.2.5 - Fixed Beta User Registration**
+- Fixed registration error for beta users 
+
 **February 4, 2020 - v1.1.2.4 - Queuing and Inviting More Users, Education Links and Info, Administration**
 - Users will receive a confirmation email after joining the beta wait list
 - Email removal feature is now more prominent in the user profile 
