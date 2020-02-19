@@ -1,5 +1,10 @@
 # Health Gateway Release Notes
 
+**February 19, 2020 - v1.1.3 - Immunization and Administration**
+- Initial work on providing Immunization data
+- Administration module to manage client feedbac
+- Administration module fixes
+
 **February 5, 2020 - v1.1.2.5 - Fixed Beta User Registration**
 - Fixed registration error for beta users 
 
