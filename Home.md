@@ -1,6 +1,6 @@
 # Health Gateway Release Notes
 
-**March 3rd, 2020 - v1.1.4 - Account Management**
+**March 3, 2020 - v1.1.4 - Account Management**
 - **Terms of Service**: We added a feature which will notify users via email when the Terms of Service has been updated. Users who are logging in for the first time since the Terms of Service have been updated will see a banner notifying them of the update when they login. 
 - **Account Closure**: We added a feature which allows users to close their Health Gateway account from the profile page. If a user clicks on the "Close My Account" link, their account will be deactivated for 30 days, during which they can recover the account. After 30 days has elapsed, the user's account and personally entered information (once note feature is implemented) will be removed permanently. 
 - This release also includes minor fixes for the Administration Module of the Health Gateway. 
