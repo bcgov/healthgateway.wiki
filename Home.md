@@ -2,7 +2,7 @@
 
 **March 17, 2020 - v1.1.5 - Patient Notes, Enhanced Medication Progress, Admin Dashboard Stats**
 - **New Feature: Patient Notes** - Based on early feedback and interviews, users expressed a common desire to be able to add their own notes. In this sprint, we are releasing the first iteration of Patient Notes, a simple free text entry into the Health Care Timeline. Users can add, edit and delete notes and if they close their accounts, the notes are deleted from the application. 
-- **Enhanced Medications** - We did further development to enable viewing of the full medication history, currently limited to 14 months. 
+- **Enhanced Medications** - We did further development to enable viewing of the full medication history, currently limited to 14 months. We expect this enhanced medication list to be available in the next sprint or two. 
 - **Admin Dashboard Stats** - As more British Columbians register and start using the Health Gateway, we want to monitor the stats so we can best support the growing number of users. 
 
 **March 3, 2020 - v1.1.4 - Account Management**
