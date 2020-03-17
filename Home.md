@@ -1,5 +1,10 @@
 # Health Gateway Release Notes
 
+**March 17, 2020 - v1.1.5 - Patient Notes, Enhanced Medication Progress, Admin Dashboard Stats**
+- **New Feature: Patient Notes** - Based on early feedback and interviews, users expressed a common desire to be able to add their own notes. In this sprint, we are releasing the first iteration of Patient Notes, a simple free text entry into the Health Care Timeline. Users can add, edit and delete notes and if they close their accounts, the notes are deleted from the application. 
+- **Enhanced Medications** - We did further development to enable viewing of the full medication history, currently limited to 14 months. 
+- **Admin Dashboard Stats** - As more British Columbians register and start using the Health Gateway, we want to monitor the stats so we can best support the growing number of users. 
+
 **March 3, 2020 - v1.1.4 - Account Management**
 - **Terms of Service**: We added a feature which will notify users via email when the Terms of Service has been updated. Users who are logging in for the first time since the Terms of Service have been updated will see a banner notifying them of the update when they login. 
 - **Account Closure**: We added a feature which allows users to close their Health Gateway account from the profile page. If a user clicks on the "Close My Account" link, their account will be deactivated for 30 days, during which they can recover the account. After 30 days has elapsed, the user's account and personally entered information (once note feature is implemented) will be removed permanently. 
