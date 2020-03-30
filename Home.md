@@ -1,8 +1,8 @@
 # Health Gateway Release Notes
 **March 31, 2020** - v1.1.6 - Enhanced Medication Service, Filters and Printing 
 - **Enhanced Medications** - We have end to end functionality on our new medication service, with the same look and feel, but for most users, the list of dispensed medications will be more comprehensive than the current 14 month view. This feature will be finalized and deployed in the next sprint or two. 
--**New Feature: Timeline Filters** - We built filters for the health care timeline which allow you to filter between Medications and Notes and any future data sets. 
--**Printing** - User feedback suggested that a print function would support consultations, as patients often have bring notes on paper to review with their care providers during their appointments. This is the first iteration of the print feature and produces printout of what is displayed on the timeline. Users can select filters and then print as needed. 
+- **New Feature: Timeline Filters** - We built filters for the health care timeline which allow you to filter between Medications and Notes and any future data sets. 
+- **Printing** - User feedback suggested that a print function would support consultations, as patients often have bring notes on paper to review with their care providers during their appointments. This is the first iteration of the print feature and produces printout of what is displayed on the timeline. Users can select filters and then print as needed. 
 
 **March 17, 2020 - v1.1.5 - Patient Notes, Enhanced Medication Progress, Admin Dashboard Stats**
 - **New Feature: Patient Notes** - Based on early feedback and interviews, users expressed a common desire to be able to add their own notes. In this sprint, we are releasing the first iteration of Patient Notes, a simple free text entry into the Health Care Timeline. Users can add, edit and delete notes and if they close their accounts, the notes are deleted from the application. 
