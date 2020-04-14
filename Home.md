@@ -1,9 +1,9 @@
 # Health Gateway Release Notes
-**April 15, 2020** - v1.1.7 - User Interface Enhancements, User Support 
+**April 15, 2020 - v1.1.7 - User Interface Enhancements, User Support **
 - **User Interface Enhancements** - As new functionality is continually developed, the application menu was revamped to allow for easy navigation, with features accessible from the menu. We also added a pagination feature for those with large numbers of records. 
 - **User Support** - To better support our users, we added an email management feature which will allow the Health Gateway team to resend emails, such as Beta Invites for wait listed users. The feedback form has been updated to allow users to provide feedback and have their questions answered. When messages are sent through this contact form, the Health Gateway team will be able to respond via email. 
 
-**March 31, 2020** - v1.1.6 - Enhanced Medication Service, Filters and Printing 
+**March 31, 2020 - v1.1.6 - Enhanced Medication Service, Filters and Printing** 
 - **Enhanced Medications** - We have end to end functionality on our new medication service, with the same look and feel, but for most users, the list of dispensed medications will be more comprehensive than the current 14 month view. This feature will be finalized and deployed in the next sprint or two. 
 - **New Feature: Timeline Filters** - We built filters for the health care timeline which allow you to filter between Medications and Notes and any future data sets. 
 - **Printing** - User feedback suggested that a print function would support consultations, as patients often have bring notes on paper to review with their care providers during their appointments. This is the first iteration of the print feature and produces printout of what is displayed on the timeline. Users can select filters and then print as needed. 
