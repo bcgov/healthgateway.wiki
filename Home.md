@@ -1,5 +1,5 @@
 # Health Gateway Release Notes
-**April 15, 2020 - v1.1.7 - User Interface Enhancements, User Support **
+**April 15, 2020 - v1.1.7 - User Interface Enhancements, User Support**
 - **User Interface Enhancements** - As new functionality is continually developed, the application menu was revamped to allow for easy navigation, with features accessible from the menu. We also added a pagination feature for those with large numbers of records. 
 - **User Support** - To better support our users, we added an email management feature which will allow the Health Gateway team to resend emails, such as Beta Invites for wait listed users. The feedback form has been updated to allow users to provide feedback and have their questions answered. When messages are sent through this contact form, the Health Gateway team will be able to respond via email. 
 
