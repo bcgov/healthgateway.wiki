@@ -1,6 +1,6 @@
 # Health Gateway Release Notes
 **April 29, 2020 - v1.1.8 - Security, Communications and Profile Menu**
-- **Security** - To close out our final sprint for Release 1.1, the Health Gateway team ensured compliance with government security standards. 
+- **Security** - To close out our final sprint for Release 1.1, the Health Gateway team ensured compliance with government security standards as we transition to our enhanced medication service. 
 - **Communications** - We added a communication module for Health Gateway administrators, enabling the ability to add scheduled banner posts to the landing page. 
 - **Profile Menu** - To maintain consistency for users using the menu, we added links to the menu for users who are on the profile page. 
 
