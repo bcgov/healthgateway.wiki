@@ -1,5 +1,5 @@
 # Health Gateway Release Notes
-**May 4, 2020 - v1.1.8.1 - Launched Enhanced Medications"
+**May 4, 2020 - v1.1.8.1 - Launched Enhanced Medications**
 - **Full History of Medications** - Users of the Health Gateway can now see the full history of medications in the PharmaNet system, as far back as 1996. Due to system limitations, the Health Gateway returns up to 20,000 dispensed medication records. 
 
 **April 29, 2020 - v1.1.8 - Security, Communications and Profile Menu**
