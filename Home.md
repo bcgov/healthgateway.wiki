@@ -1,4 +1,11 @@
 # Health Gateway Release Notes
+
+**June 26, 2020 - v1.2.1.2 - Hot-fix for Brand Name Look-up**
+- This hot-hot fix implemented improvements to the medication query, to address lengthy loading times and occasional timeouts. 
+
+**June 23, 2020 - v1.2.1.1 - Hot-fix for Logging**
+- We improved our logs to assist with debugging.  
+
 **May 4, 2020 - v1.1.8.1 - Launched Enhanced Medications**
 - **Full History of Medications** - Users of the Health Gateway can now see the full history of medications in the PharmaNet system, as far back as 1996. Due to system limitations, the Health Gateway returns up to 20,000 dispensed medication records. 
 
