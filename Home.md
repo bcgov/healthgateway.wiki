@@ -1,9 +1,9 @@
 # Health Gateway Release Notes
 
-**June 26, 2020 - v1.2.1.2 - Hot-fix for Brand Name Look-up**
+**June 26, 2020 - v1.2.1.2 - Fixed Brand Name Look-up**
 - This hot-fix implemented improvements to the medication query, to address lengthy loading times and occasional timeouts. 
 
-**June 23, 2020 - v1.2.1.1 - Hot-fix for Logging**
+**June 23, 2020 - v1.2.1.1 - Enhanced Logging**
 - We improved our logs to assist with debugging.  
 
 **May 4, 2020 - v1.1.8.1 - Launched Enhanced Medications**
