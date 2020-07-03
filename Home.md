@@ -1,9 +1,13 @@
 # Health Gateway Release Notes
 
-**June 26, 2020 - v1.2.1.2 - Fixed Brand Name Look-up**
+**July 3, 2020 - v1.2.1 - Banner Posts, UI Improvements**
+- We implemented a feature which will allow us to post banner messages to be displayed on the landing page, such as important updates. 
+- Improvements to the user interface include updates to the timeline cards and renaming the "Notes" filter to "My Notes" for clarity. 
+
+**June 26, 2020 - v1.2.0.2 - Fixed Brand Name Look-up**
 - This hot-fix implemented improvements to the medication query, to address lengthy loading times and occasional timeouts. 
 
-**June 23, 2020 - v1.2.1.1 - Enhanced Logging**
+**June 23, 2020 - v1.2.0.1 - Enhanced Logging**
 - We improved our logs to assist with debugging.  
 
 **May 4, 2020 - v1.1.8.1 - Launched Enhanced Medications**
