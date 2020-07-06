@@ -1,4 +1,6 @@
 # Health Gateway Release Notes
+**July 6, 2020 - v1.2.2.1 - Fixed Protective Word**
+- We implemented a fix to allow user to enter protective word correctly. 
 
 **July 3, 2020 - v1.2.1 - Banner Posts, UI Improvements**
 - We implemented a feature which will allow us to post banner messages to be displayed on the landing page, such as important updates. 
