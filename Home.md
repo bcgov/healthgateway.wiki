@@ -1,5 +1,12 @@
 # Health Gateway Release Notes
-**July 6, 2020 - v1.2.2.1 - Fixed Protective Word**
+**July 15, 2020 - v1.2.2 - Navigation, Usability and Token Storage**
+- As the Health Gateway could potentially display numerous records for users, we improved the navigation from the month calendar. You can now click on the icon on a specific date and be taken to the list view for details. 
+- The sidebar menu has been updated to show sub-menu items to minimize clutter and only show buttons in the context of the page they are relevant to (Timeline and Profile). 
+- The "Notes" feature of the site will show a popover with a brief description of what the feature can be used for. 
+- The loading spinner was enhanced to convey to the user that records are being fetched. 
+- Finally, token storage was enhanced to allow for larger access tokens in cookie storage. 
+
+**July 6, 2020 - v1.2.1.1 - Fixed Protective Word**
 - We implemented a fix to allow user to enter protective word correctly. 
 
 **July 3, 2020 - v1.2.1 - Banner Posts, UI Improvements**
