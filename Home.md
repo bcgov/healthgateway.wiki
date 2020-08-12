@@ -1,4 +1,7 @@
 # Health Gateway Release Notes
+**August 12, 2020 - v1.2.4 - Landing Page, Troubleshooting, Analytics**
+- 
+
 **July 29, 2020 - v1.2.3 - Calendar Navigation, Email Communications, Decommission HNClient**
 - We implemented features that now allow users to navigate within the calendar month view by adding a date picker. Note that only months and years with health records can be selected, enabling faster discovery of health records. Also, when a user toggles between month and list view, the date context remains. That is, a user can flip back and forth between the two views while staying on the same relative date range. 
 - The Health Gateway team can now send communication emails to users. 
