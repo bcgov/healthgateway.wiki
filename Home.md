@@ -1,4 +1,5 @@
 # Health Gateway Release Notes
+
 **August 12, 2020 - v1.2.4 - Landing Page, Troubleshooting, Analytics**
 - 
 
