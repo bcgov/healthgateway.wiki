@@ -1,5 +1,7 @@
 # Health Gateway Release Notes
 
+**August 13, 2020 - v1.2.4.2 - Hotfix to add Google Verification for Search Console** 
+
 **August 12, 2020 - v1.2.4 - Landing Page, Troubleshooting, Analytics**
 - The landing page was updated to provide some clarity around available data in the Health Gateway and goals to be realized through future features
 
