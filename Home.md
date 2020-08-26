@@ -1,4 +1,6 @@
 # Health Gateway Release Notes
+**August 26, 2020 - v1.2.5 - COVID-19 Test Results, Calendar Enhancements, Application Star Rating, Health Insights"
+- To support the COVID-19 response, the Health Gateway will now provide access to COVID-19 test results for BC residents. This feature includes a notification via SMS/Email that the COVID-19 result is available. 
 
 **August 13, 2020 - v1.2.4.2 - Hotfix to add Google Verification for Search Console** 
 
