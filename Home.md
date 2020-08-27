@@ -1,5 +1,5 @@
 # Health Gateway Release Notes
-**August 27, 2020 - v1.2.5.1 - Fixed Title for COVID Lab Result, Mobile Menu Close"
+**August 27, 2020 - v1.2.5.3 - Fixed Title for COVID Lab Result, Mobile Menu Close**
 - This was a minor fix to the COVID-19 Lab Result timeline entry, to show a more descriptive title, rather than the type of test administered. 
 - The mobile menu was updated to show an "X" to close the menu. 
 **August 26, 2020 - v1.2.5 - COVID-19 Test Results, Calendar Enhancements, Application Star Rating, Health Insights**
