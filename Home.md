@@ -1,4 +1,7 @@
 # Health Gateway Release Notes
+**September 10, 2020 - v1.2.6 - Menu Enhancements, MSP and Immunization Records**
+- We implemented minor enhancements to the menu buttons and mobile menu. 
+- This sprint included integration work with Immunization and Medical Service Plan billing systems. Data is now displayed in the Health Gateway development environment and final testing and validation will take place prior to production launch. 
 **August 27, 2020 - v1.2.5.3 - Fixed Title for COVID Lab Result, Mobile Menu Close**
 - This was a minor fix to the COVID-19 Lab Result timeline entry, to show a more descriptive title, rather than the type of test administered. 
 - The mobile menu was updated to show an "X" to close the menu. 
