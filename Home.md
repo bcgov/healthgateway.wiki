@@ -1,3 +1,5 @@
+Notice: Release Notes are now located in the [Health Gateway application](https://www.healthgateway.gov.bc.ca/release-notes). 
+
 # Health Gateway Release Notes
 **September 10, 2020 - v1.2.6 - Menu Enhancements, MSP and Immunization Records**
 - We implemented minor enhancements to the menu buttons and mobile menu. 
