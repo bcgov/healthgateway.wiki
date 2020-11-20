@@ -169,4 +169,4 @@ Close your iTerm window and restart.
 
 Ensure that you run the application in Chrome as Safari had a known authentication error.  
 
-Please proceed to the [General Setup](./Configuration.md) section to complete your Health Gateway development environment.
+Please proceed to the [General Setup](Configuration) section to complete your Health Gateway development environment.

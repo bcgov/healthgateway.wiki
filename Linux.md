@@ -118,4 +118,4 @@ if [ "$TERM" != "linux" ] && [ -f "$GOPATH/bin/powerline-go" ]; then
 fi
 ```
 
-Please proceed to the [General Setup](./Configuration.md) section to complete your Health Gateway development environment.
+Please proceed to the [General Setup](Configuration) section to complete your Health Gateway development environment.

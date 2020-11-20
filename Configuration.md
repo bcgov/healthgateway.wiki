@@ -135,4 +135,4 @@ if successful close PGAdmin.
 If using VS Code open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
 If using Visual Studio 2019, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
 
-Review each application in [section 3](../README.md) of the main README to configure individual applications.
+Review each application in [section 3](Home) of the main Wiki to configure individual applications.

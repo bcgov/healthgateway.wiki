@@ -183,4 +183,4 @@ choco install visualstudio2019enterprise --package-parameters "--add Microsoft.V
 
 ### Next Steps
 
-Please proceed to the [General Setup](./Configuration.md) section to complete your Health Gateway development environment.
+Please proceed to the [General Setup](Configuration) section to complete your Health Gateway development environment.
