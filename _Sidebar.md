@@ -1,5 +1,5 @@
-Home
-Workstation Setup
-Workstation Setup: Windows
-Workstation Setup: Mac
-Workstation Setup: Linux
+* [Home](Home)
+* Workstation Setup
+  * [Windows](Windows)
+  * [Mac](Mac)
+  * [Linux](Linux)
