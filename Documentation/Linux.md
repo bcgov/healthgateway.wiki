@@ -11,7 +11,7 @@ The Linux software setup is also performed on Windows to provide a near identica
 
 The following software will be installed:
 
-* .Net Core 3.1 and EF tooling
+* .Net Core 5.0 and EF tooling
 * Node Version Manager
 * Docker
 * VS Code
@@ -25,7 +25,7 @@ Please open a bash shell and perform the following:
 ```bash
 wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb;rm packages-microsoft-prod.deb
-sudo apt-get update;sudo apt-get install -y apt-transport-https && sudo apt-get update && sudo apt-get install -y dotnet-sdk-3.1
+sudo apt-get update;sudo apt-get install -y apt-transport-https && sudo apt-get update && sudo apt-get install -y dotnet-sdk-5.0
 dotnet tool install --global dotnet-ef
 ```
 

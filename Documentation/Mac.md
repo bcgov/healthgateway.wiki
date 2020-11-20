@@ -9,7 +9,7 @@
 
 * Homebrew and Bash
 * Chrome
-* .Net Core 3.1 and EF tooling
+* .Net Core 5.0 and EF tooling
 * Node
 * Docker
 * VS Code
