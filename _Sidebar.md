@@ -1,4 +1,7 @@
 * [Home](Home)
+* Developer Standard and Processes
+  * [Coding Standards](standards)
+  * [Processes](processes)
 * Workstation Setup
   * [Windows](Windows)
   * [Mac](Mac)
