@@ -1,7 +1,7 @@
 # Developer Documentation
 
 1. Developer Standards
-    * [Code Standards](./Documentation/standards.md)
+    * [Code Standards](Documentation/standards)
     * [Git and Azure Development Processes](./Documentation/processes.md)
 
 1. Workstation Setup
