@@ -1,7 +1,9 @@
 * [Home](Home)
 * Developer Standard and Processes
+  * [Bug Triage](bugtriage)
   * [Coding Standards](standards)
-  * [Processes](processes)
+  * [Git Workflow](gitworkflow)
+  * [PR Review Guidance](prguidance)
 * Workstation Setup
   * [Windows](Windows)
   * [Mac](Mac)

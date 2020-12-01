@@ -1,4 +1,4 @@
-# Git and Azure Development processes
+# Git Workflow and Branching Strategies
 
 ## Git Commits
 
