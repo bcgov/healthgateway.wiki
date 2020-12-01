@@ -1,6 +1,6 @@
 * [Home](Home)
 * Developer Standard and Processes
-  * [Bug Triage](bugtriage)
+  * [Defect Management](defectmgmt)
   * [Coding Standards](standards)
   * [Git Workflow](gitworkflow)
   * [PR Review Guidance](prguidance)
