@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Architecture Summary](architecture)
 * Developer Standard and Processes
   * [Defect Management](defectmgmt)
   * [Coding Standards](standards)
