@@ -15,7 +15,7 @@ Only the resource owner, at this point, can query for their lab results through 
 ## Typical flow
 
 
-<img src="diagrams/out/PHSA_CDC_Laboratory_Flow.png"
+<img src="images/PHSA_CDC_Laboratory_Flow.png"
      alt="PHSA CDC Lab Results Flow"
      style="float: left; margin-right: 5000px; border: none; padding: 10px; border-radius: 5px;" />
 
