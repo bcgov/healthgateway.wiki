@@ -21,4 +21,4 @@
   * [JobScheduler](jobscheduler)
   * [AdminWebClient](adminwebclient)
 7. RedHat SSO Authorization Server
-  * [Keycloak Configuration](Keycloak-Config)
+  * [Keycloak Configuration](Keycloak-Configuration)
