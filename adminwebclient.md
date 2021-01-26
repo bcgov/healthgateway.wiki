@@ -23,7 +23,7 @@ Add the following text:
 }
 ```
 
-save the file.
+Save the file and make sure to replace [YOUR IP] with your local IPV4 address. Get a Client Secret from the Health Gateway team.
 
 ## Run Admin WebClient
 
