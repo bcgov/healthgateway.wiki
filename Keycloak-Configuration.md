@@ -9,15 +9,15 @@ The HealthGateway project has three realms assigned to it for Dev, Test and Prod
 
 ### Development Keycloak
 
-<https://sso-dev.pathfinder.gov.bc.ca/auth/realms/ff09qn3f>
+<https://dev.oidc.gov.bc.ca/auth/realms/ff09qn3f>
 
 ### Test and Demo Keycloak
 
-<https://sso-test.pathfinder.gov.bc.ca/auth/realms/ff09qn3f>
+<https://test.oidc.gov.bc.ca/auth/realms/ff09qn3f>
 
 ### Production Keycloak
 
-<https://sso.pathfinder.gov.bc.ca/auth/realms/ff09qn3f>
+<https://oidc.gov.bc.ca/auth/realms/ff09qn3f>
 
 ## Realm Settings
 
@@ -34,7 +34,7 @@ OpenID endpoint discovery URL is an important end point for discovering the usef
 
 | Dev | URL |
 | ------ | ------|
-|OpenID Endpoint Configuration | <https://sso-dev.pathfinder.gov.bc.ca/auth/realms/ff09qn3f/.well-known/openid-configuration> |
+|OpenID Endpoint Configuration | <https://dev.oidc.gov.bc.ca/auth/realms/ff09qn3f/.well-known/openid-configuration> |
 
 ## Clients
 
@@ -52,7 +52,7 @@ Aside from the Keycloak built-in clients, such as 'account', 'admin-cli', we add
 
 Client Scopes determine what resource owner claims can be asked for. For example, if a client is assigned the scope 'patient/Patient.read', and HL7 FHIR type scope, and 'Requires Consent' is turned off for that client, then that client can call resources that require the presence of that scope in the access_token.
 
-When a scope is optional, it just means that the client must explicitely request it as part of the OAuth2 flow that gathers the access_token, i.e. code flow with OIDC, as an example.
+When a scope is optional, it just means that the client must explicitly request it as part of the OAuth2 flow that gathers the access_token, i.e. code flow with OIDC, as an example.
 
 Clients, such as those listed above, can only request or be assigned scopes that are defined in this section of the configuration.
 
@@ -93,7 +93,7 @@ The following are realm-level roles, and default roles for OAuth2 and UMA.
 | Role Name | Composite | Description |
 | ------ | ------ | ------ |
 | access_hnclient | False | Full access to HL7v2 message API through HNClient proxy. Only the medication-service client. |
-| access_patient | False | Provides acces to Patient data|
+| access_patient | False | Provides access to Patient data|
 | AdminUser | False | Administrator user role of the Health Gateway solution. Grants access to the admin dashboard and related functions. |
 | HangfireUser | False | The role a user must be in to access the HealthGateway JobScheduler Dashboard, an implementation of Hangfire. |
 
