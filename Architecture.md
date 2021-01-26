@@ -1,8 +1,8 @@
 # High-Level HealthGateway Architecture
 
-<img src="images/HealthGatewayArchitecture.svg"
+<img src="images/HealthGatewayArchitecture-2.jpg"
      alt="High-Level HealthGateway Architecture"
-     style="float: left; margin-right: 5000px; border: 1px solid #ccc; padding: 10px; border-radius: 5px;" />
+     style="float: left; margin-right: 3000px; border: 1px solid #ccc; padding: 10px; border-radius: 5px;" />
 
 ## Accessing Existing Health Services
 
