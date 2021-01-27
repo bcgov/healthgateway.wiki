@@ -1,6 +1,6 @@
 # High-Level HealthGateway Architecture
 
-<img src="images/HealthGatewayArchitecture-2.png"
+<img src="images/HealthGatewayArchitecture-2.jpg"
      alt="High-Level HealthGateway Architecture"
      style="float: left; margin-right: 3000px; border: 1px solid #ccc; padding: 10px; border-radius: 5px;" />
 
