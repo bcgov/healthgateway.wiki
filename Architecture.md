@@ -10,9 +10,9 @@
 
 * PLIS (Provincial Laboratory Information System) is accessed over an API (currently HL7v3) to access laboratory results.
 
-* PharmaNet is accessed over Health Network Interface, a secure encrypted interface to the PharmaNet network allowing the HealthGateway to access a role-based set of HL7v2 Medications queries for medications history and contraindications and drug monographs.
+* PharmaNet is accessed via a PharmaNet Proxy service, an HIBC managed web service, and uses a secure encrypted interface authenticated with certificates and secrets. This allows us to access PharmaNet interfaces allowing the HealthGateway to access the Oracle secondary non-OLTP "ODR" database for queries for medications histor, drug contraindications and drug monographs. In the future, we will add the ability to retrieve prescriptions once electronic prescribing is deployed (late 2021).
 
-* Panorama is the public health data bank managing immunizations for British Columbians. Access to Panorama to return a patient's immunization record is an important capability of the HealthGateway.  The API is HL7 FHIR with OAuth 2 authentication to access the APIs.  
+* Panorama is the public health data bank managing immunizations for British Columbians. Access to Panorama to return a patient's immunization record is an important capability of the HealthGateway.  The API is HL7 FHIR with OAuth 2 authentication to access the APIs.  These are part of a suite of RESTful APIs supported by PHSA. 
 
 ## Notable Features
 
