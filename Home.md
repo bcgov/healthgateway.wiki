@@ -4,8 +4,10 @@
    * [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)
   
 2. Developer Standards
-    * [Code Standards](standards)
-       * [Git and Azure Development Processes](./Documentation/processes.md)
+    * [Defect Management](defectmgmt)
+    * [Coding Standards](standards)
+    * [Git Workflow](gitworkflow)
+    * [PR Review Guidance](PRguidance)
 
 3. Workstation Setup 
  * [Windows](Windows)
