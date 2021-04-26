@@ -1,7 +1,7 @@
 * [Home](Home)
 1. [Architecture and Design](Architecture)
  * [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)
-1. Developer Standard and Processes
+2. Developer Standard and Processes
  * [Defect Management](defectmgmt)
  * [Coding Standards](standards)
  * [Git Workflow](gitworkflow)
