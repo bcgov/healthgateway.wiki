@@ -8,6 +8,8 @@
     * [Coding Standards](standards)
     * [Git Workflow](gitworkflow)
     * [PR Review Guidance](PRguidance)
+    * [Static Analysis](sonarcloud)
+
 
 3. Workstation Setup 
  * [Windows](Windows)
