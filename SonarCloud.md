@@ -37,7 +37,8 @@
 
 * `npm --prefix WebClient/src/ClientApp test`
 
->You might not need to run the npm tests if analyzing a specific project, if running on WebClient change prefix path accordingly.
+>You might not need to run the npm tests if analyzing a specific project
+>if running on WebClient change prefix path accordingly.
 
 ### Build
 * `dotnet build`
@@ -45,4 +46,4 @@
 ### Finish
 * `dotnet sonarscanner end /d:login=<token>`
 
-### You can check out the statistics at [https://sonarcloud.io/dashboard?id=<project_key>]
+### You can check out the statistics at https://sonarcloud.io/dashboard?id=<project_key>
