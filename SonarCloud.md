@@ -7,11 +7,11 @@
 ### Install sonarscanner:
 * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
 
-### Create an account on https://sonarcloud.io
+### Create an account on sonarcloud[https://sonarcloud.io].
 
-### Create your own organization and project, make notes of the keys you created
+### Create your own organization and project, make notes of the keys you created.
 
-### Create an access token (My Account > Security > Generate Tokens), make note of it
+### Create an access token (My Account > Security > Generate Tokens), make note of it.
 
 ### Begin analysis
 * `dotnet sonarscanner begin /s:<configuration_file>/healthgateway/Apps/sonar-config.xml /k:<project_key> /o:<organization_key> /d:sonar.login=<token>`
