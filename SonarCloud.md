@@ -38,6 +38,7 @@
 * `npm --prefix WebClient/src/ClientApp test`
 
 >You might not need to run the npm tests if analyzing a specific project
+
 >if running on WebClient change prefix path accordingly.
 
 ### Build
