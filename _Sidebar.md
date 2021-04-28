@@ -6,6 +6,7 @@
  * [Coding Standards](standards)
  * [Git Workflow](gitworkflow)
  * [PR Review Guidance](prguidance)
+ * [Static Analysis](sonarcloud)
 3. Workstation Setup
  * [Windows](Windows)
  * [Mac](Mac)
