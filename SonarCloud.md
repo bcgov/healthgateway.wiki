@@ -16,10 +16,14 @@
 1. Begin analysis
 * `dotnet sonarscanner begin /s:<configuration_file>/healthgateway/Apps/sonar-config.xml /k:<project_key> /o:<organization_key> /d:sonar.login=<token>`
 
->> configuration_file: you must provide the full path to the configuration file healthgateway/Apps/sonar-config.xml, relative paths do not work.
->> project_key: The project key you created.
->> organization_key: The organization key you created.
->> token: The access token you generated.
+> configuration_file: you must provide the full path to the configuration file healthgateway/Apps/sonar-config.xml, relative paths do not work.
+
+> project_key: The project key you created.
+
+> organization_key: The organization key you created.
+
+> token: The access token you generated.
+
 
 * Run Tests and Generate Coverage Reports
 *  Choose the scope:
