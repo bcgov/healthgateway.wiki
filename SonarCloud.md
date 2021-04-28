@@ -7,7 +7,7 @@
 ### Install sonarscanner:
 * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
 
-### Create an account on sonarcloud.io
+### Create an account on https://sonarcloud.io
 
 ### Create your own organization and project, make notes of the keys you created
 
@@ -44,4 +44,4 @@
 ### Finish
 * `dotnet sonarscanner end /d:login=<token>`
 
-### You can check out the statistics at https://sonarcloud.io/dashboard?id=<project_key>
+### You can check out the statistics at [https://sonarcloud.io/dashboard?id=<project_key>]
