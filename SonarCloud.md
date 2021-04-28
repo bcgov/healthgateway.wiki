@@ -1,8 +1,8 @@
-SonarCloud is being used as the static code analysis for code quality and security standards.
+### SonarCloud is being used as the static code analysis for code quality and security standards.
 
-* [Current statistics](https://sonarcloud.io/dashboard?id=bcgov_healthgateway).
+##  [Current statistics](https://sonarcloud.io/dashboard?id=bcgov_healthgateway).
 
-* Performing Static Analysis Locally
+##  Performing Static Analysis Locally
 
 1. Install sonarscanner:
 * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
