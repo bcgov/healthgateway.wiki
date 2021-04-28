@@ -5,7 +5,7 @@ SonarCloud is being used as the static code analysis for code quality and securi
 2. Performing Static Analysis Locally
 
 * Install sonarscanner by running the command line:
-** `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
+* * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
 
 * Create an account on sonarcloud.io
 
