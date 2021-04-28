@@ -7,7 +7,7 @@
 ### Install sonarscanner:
 * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
 
-### Create an account on sonarcloud[https://sonarcloud.io].
+### Create an account on [SonarCloud](https://sonarcloud.io).
 
 ### Create your own organization and project, make notes of the keys you created.
 
