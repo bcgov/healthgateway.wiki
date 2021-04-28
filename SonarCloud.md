@@ -14,6 +14,10 @@
 ### Create an access token (My Account > Security > Generate Tokens), make note of it.
 
 ### Begin analysis
+*  Run the following commands on healthgateway/Apps folder:
+
+>For analyzing a specific project run the following on the main project folder (e.g. healthgateway/Apps/WebClient).
+
 * `dotnet sonarscanner begin /s:<configuration_file>/healthgateway/Apps/sonar-config.xml /k:<project_key> /o:<organization_key> /d:sonar.login=<token>`
 
 > configuration_file: you must provide the full path to the configuration file healthgateway/Apps/sonar-config.xml, relative paths do not work.
@@ -26,9 +30,6 @@
 
 
 ### Run Tests and Generate Coverage Reports
-*  Run the following commands on healthgateway/Apps folder:
-
->For analyzing a specific project run the following on the main project folder (e.g. healthgateway/Apps/WebClient).
 
 * `dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=opencover --logger:"xunit;LogFileName=results.xml"`
 
