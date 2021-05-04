@@ -10,19 +10,22 @@ Once you have workstation configured, you will have to perform some configuratio
 
 You may want to run VS Code and add one or more of the following extensions:
 
-* C#
+* Auto Close Tag
+* Auto Rename Tag
 * Beautify
 * Bracket Pair Colorizer 2
+* C#
 * Docker
+* ESLint
 * GitLens
+* Jest
+* Markdown Preview Enhanced
+* markdownlint
 * Material Theme
 * Material Theme Icons
-* markdownlint
 * npm
-* ESlint
+* Prettier
 * Remote - WSL
-* Auto Rename Tag
-* Auto Close Tag
 
 ## Acquiring the Health Gateway code
 
