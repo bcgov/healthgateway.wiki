@@ -70,3 +70,9 @@ npm run serve
 * Open a Chrome session to [http://localhost:5010/admin](http://localhost:5010/admin)
 * Authenticate with your IDIR
 * All functionality should work
+
+## Troubleshooting
+### Correlation failed
+Sometimes the browser prevents a cookie required by the oidc flow to be set. The error message would contain ```System.Exception: Correlation failed```
+
+* Fix: In Chrome set ```SameSite by default cookies``` setting under ```chrome://flags/``` to **Disabled**
