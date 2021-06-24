@@ -4,6 +4,7 @@
 2. Developer Standard and Processes
  * [Defect Management](defectmgmt)
  * [Coding Standards](standards)
+ * [Testing Standards](Testing-Standards)
  * [Git Workflow](gitworkflow)
  * [PR Review Guidance](prguidance)
  * [Static Analysis](sonarcloud)
