@@ -150,7 +150,8 @@ which nvm
 
 ```bash
 brew install go
-go get -u github.com/justjanne/powerline-go
+go get -u github.com/justjanne/powerline-go ~ deprecated
+go install github.com/justjanne/powerline-go@latest
 ```
 
 Add the following to your .bash_profile
