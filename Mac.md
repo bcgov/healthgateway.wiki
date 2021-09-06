@@ -87,7 +87,7 @@ brew install --cask pgadmin4
 
 ```bash
 curl  -LOJ  https://github.com/microsoft/cascadia-code/releases/download/v2007.01/CascadiaCode-2007.01.zip
-sudo unzip -j -d /Library/Fonts CascadiaCode-2007.01.zip ttf/*
+sudo unzip -j -d /Library/Fonts CascadiaCode-2007.01.zip ttf/\*
 rm CascadiaCode-2007.01.zip
 ```
 
