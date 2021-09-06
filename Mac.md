@@ -113,7 +113,7 @@ Save your settings.json file.
 #### iTerm2
 
 ```bash
-brew cask install iterm2
+brew install --cask iterm2
 ```
 
 Configure iTerm to use Cascadia Code font and ligatures by
