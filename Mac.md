@@ -78,7 +78,7 @@ brew cask install visual-studio-code
 ### PGAdmin
 
 ```bash
-brew cask install pgadmin4
+brew install --cask pgadmin4
 ```
 
 ### Optional Software
