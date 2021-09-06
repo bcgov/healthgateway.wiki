@@ -72,7 +72,7 @@ A docker tutorial "Get Started With Docker" will open automatically and you can 
 ### VS Code
 
 ```bash
-brew cask install visual-studio-code
+brew install --cask visual-studio-code
 ```
 
 ### PGAdmin
