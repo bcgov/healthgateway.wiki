@@ -7,16 +7,24 @@
 
 ## Software Install
 
+* Xcode
 * Homebrew and Bash
 * Chrome
 * .Net Core 5.0 and EF tooling
 * Node
+* Node-Sass
 * Docker
 * VS Code
 * PGAdmin
 * Optional software
 
 During the installation process you will be asked for your password multiple times.
+
+### Xcode
+
+Download and install from Apple Store.
+Open Xcode after installation,  accept licensing agreement and proceed with any additional updates that may be required.
+Note: this installation may take awhile.
 
 ### Homebrew and Bash
 
@@ -53,6 +61,12 @@ dotnet tool install --global dotnet-ef
 
 ```bash
 brew install node
+```
+
+### Node-Sass
+
+```bash
+brew install node-sass
 ```
 
 ### Docker
