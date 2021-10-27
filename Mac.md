@@ -12,7 +12,6 @@
 * Chrome
 * .Net Core 5.0 and EF tooling
 * Node
-* Node-Sass
 * Docker
 * VS Code
 * PGAdmin
