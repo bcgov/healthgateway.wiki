@@ -56,12 +56,6 @@ dotnet tool install --global dotnet-ef
 brew install node
 ```
 
-### Node-Sass
-
-```bash
-brew install node-sass
-```
-
 ### Docker
 
 ```bash
