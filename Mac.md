@@ -7,8 +7,7 @@
 
 ## Software Install
 
-* Xcode
-* Homebrew and Bash
+* Xcode, Homebrew, and Bash
 * Chrome
 * .Net Core 5.0 and EF tooling
 * Node
@@ -19,17 +18,12 @@
 
 During the installation process you will be asked for your password multiple times.
 
-### Xcode
-
-Download and install from Apple Store.
-Open Xcode after installation,  accept licensing agreement and proceed with any additional updates that may be required.
-Note: this installation may take awhile.
-
-### Homebrew and Bash
+### Xcode, Homebrew, and Bash
 
 Open your default terminal window and perform the following:
 
 ```console
+xcode-select --install
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
