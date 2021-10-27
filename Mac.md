@@ -31,7 +31,7 @@ Note: this installation may take awhile.
 Open your default terminal window and perform the following:
 
 ```console
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
 You will have to accept the install of XCode to continue - this will take sometime to complete.
