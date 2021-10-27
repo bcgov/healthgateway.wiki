@@ -43,7 +43,7 @@ chsh -s /usr/local/bin/bash
 brew cask install google-chrome
 ```
 
-### .Net Core
+### .Net Core (M1 Mac Review Required)
 
 ```bash
 brew cask install dotnet-sdk
@@ -56,7 +56,7 @@ dotnet tool install --global dotnet-ef
 brew install node
 ```
 
-### Docker
+### Docker (M1 Mac Review Required)
 
 ```bash
 brew cask install docker
@@ -76,7 +76,7 @@ A docker tutorial "Get Started With Docker" will open automatically and you can 
 brew install --cask visual-studio-code
 ```
 
-### PGAdmin
+### PGAdmin (M1 Mac Review Required)
 
 ```bash
 brew install --cask pgadmin4
@@ -128,7 +128,7 @@ Configure iTerm to use Cascadia Code font and ligatures by
 * Check Use Ligatures
 * Close settings and restart iTerm
 
-#### Visual Studio (optional)
+#### Visual Studio (optional - M1 Mac Review Required)
 
 ```bash
 brew cask install visual-studio
