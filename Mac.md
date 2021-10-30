@@ -90,7 +90,7 @@ A docker tutorial "Get Started With Docker" will open automatically and you can 
 brew install --cask visual-studio-code
 ```
 
-### PGAdmin (M1 Mac Review Required)
+### PGAdmin 
 
 ```bash
 brew install --cask pgadmin4
