@@ -73,9 +73,12 @@ brew install node
 brew install --cask docker
 ```
 
-Start Docker from the launchpad which should immediately prompt you with
+Start Docker from the launchpad and click Open on the prompt which states 
+* Docker is an app downloaded from the Internet...
 
-* Docker Desktop needs privileged access
+Docker will then prompt you with
+
+* Docker Desktop needs privileged access...
 
 Click ok and enter your password and then click "Install Helper" to complete the installation.  
 
