@@ -42,7 +42,7 @@ echo '/usr/local/bin/bash' | sudo tee -a /etc/shells;
 chsh -s /usr/local/bin/bash
 ```
 
-On an M1 Mac, run the following
+On an Apple Silicon Mac, run the following
 ```console
 echo '/opt/homebrew/bin/bash' | sudo tee -a /etc/shells;
 chsh -s /opt/homebrew/bin/bash
