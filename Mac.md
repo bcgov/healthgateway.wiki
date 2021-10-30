@@ -67,7 +67,7 @@ dotnet tool install --global dotnet-ef
 brew install node
 ```
 
-### Docker (M1 Mac Review Required)
+### Docker
 
 ```bash
 brew install --cask docker
