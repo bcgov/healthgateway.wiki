@@ -29,7 +29,7 @@ You may want to run VS Code and add one or more of the following extensions:
 
 ## Acquiring the Health Gateway code
 
-Open an Ubuntu 20.04 terminal or Windows command window or Mac Terminal/iTerm window.  
+Open an Ubuntu 20.04 terminal, Windows command window or Mac Terminal/iTerm window.  
 Navigate to a location where you want the application files to be created or create a new directory which will be referenced as $GATEWAYHOME going forward.
 
 ```bash
