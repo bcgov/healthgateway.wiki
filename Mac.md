@@ -70,7 +70,7 @@ brew install node
 ### Docker (M1 Mac Review Required)
 
 ```bash
-brew cask install docker
+brew install --cask docker
 ```
 
 Start Docker from the launchpad which should immediately prompt you with
