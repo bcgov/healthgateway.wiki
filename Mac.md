@@ -4,6 +4,7 @@
 
 * MacOS Catalina
 * i7 or higher processor and 16GB of RAM.
+* On an Apple Silicon Mac you will need to install Rosetta 2.
 
 ## Software Install
 
