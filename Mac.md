@@ -119,7 +119,10 @@ You should have a settings.json similar to
 ```console
 {
     "editor.fontFamily": "'Cascadia Code', Menlo, Monaco, 'Courier New', monospace",
-    "editor.fontLigatures": true
+    "editor.fontLigatures": true,
+    "terminal.integrated.cursorStyle": "underline",
+    "terminal.integrated.fontFamily": "'Cascadia Code PL', Menlo, Monaco, 'Courier New', monospace",
+    "terminal.integrated.fontSize": 12
 }
 ```
 
