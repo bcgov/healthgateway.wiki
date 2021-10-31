@@ -6,6 +6,7 @@
 * i7 or higher processor and 16GB of RAM.
 * On an Apple Silicon Mac you will need to install Rosetta 2.
 
+With the exception of Visual Studio, .Net, and PGAdmin all software runs natively under Apple Silicon.
 ## Software Install
 
 * Xcode, Homebrew, and Bash
@@ -54,7 +55,7 @@ chsh -s /opt/homebrew/bin/bash
 brew cask install google-chrome
 ```
 
-### .Net Core (M1 Mac Review Required)
+### .Net Core (Apple Silicon review required)
 
 ```bash
 brew cask install dotnet-sdk
@@ -90,7 +91,7 @@ A docker tutorial "Get Started With Docker" will open automatically and you can 
 brew install --cask visual-studio-code
 ```
 
-### PGAdmin 
+### PGAdmin
 
 ```bash
 brew install --cask pgadmin4
@@ -145,7 +146,7 @@ Configure iTerm to use Cascadia Code font and ligatures by
 * Check Use Ligatures
 * Close settings and restart iTerm
 
-#### Visual Studio (optional - M1 Mac Review Required)
+#### Visual Studio (Apple Silicon review required)
 
 ```bash
 brew cask install visual-studio
