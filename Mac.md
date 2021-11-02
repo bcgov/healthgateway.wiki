@@ -149,7 +149,7 @@ Configure iTerm to use Cascadia Code font and ligatures by
 #### Visual Studio (Apple Silicon review required)
 
 ```bash
-brew cask install visual-studio
+brew install --cask visual-studio
 ```
 
 Perform the following to configure Visual Studio to use the correct NodeJS:
@@ -157,7 +157,7 @@ Perform the following to configure Visual Studio to use the correct NodeJS:
 * From a bash shell execute
 
 ```bash
-which nvm
+which npm
 ```
 
 * Copy the path that was reported from above and launch Visual Studio
