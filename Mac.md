@@ -38,12 +38,14 @@ brew install bash
 ```
 
 On an Intel Mac, run the following
+
 ```console
 echo '/usr/local/bin/bash' | sudo tee -a /etc/shells;
 chsh -s /usr/local/bin/bash
 ```
 
 On an Apple Silicon Mac, run the following
+
 ```console
 echo '/opt/homebrew/bin/bash' | sudo tee -a /etc/shells;
 chsh -s /opt/homebrew/bin/bash
@@ -52,13 +54,13 @@ chsh -s /opt/homebrew/bin/bash
 ### Chrome
 
 ```bash
-brew cask install google-chrome
+brew install --cask google-chrome
 ```
 
-### .Net Core (Apple Silicon review required)
+### .Net Core
 
 ```bash
-brew cask install dotnet-sdk
+brew install --cask dotnet-sdk
 dotnet tool install --global dotnet-ef
 ```
 
@@ -146,24 +148,22 @@ Configure iTerm to use Cascadia Code font and ligatures by
 * Check Use Ligatures
 * Close settings and restart iTerm
 
-#### Visual Studio (Apple Silicon review required)
+#### Visual Studio
 
 ```bash
+brew tap homebrew/cask-versions
 brew install --cask visual-studio
 ```
 
-Perform the following to configure Visual Studio to use the correct NodeJS:
+Enter your password as required.
 
-* From a bash shell execute
+As of Nov 3, 2021 node and npm are not in the path for Visual Studio.  The simplest approach is to symlink node and npm under /usr/local/bin
 
 ```bash
-which npm
+cd /usr/local/bin
+sudo ln -sf /opt/homebrew/bin/node
+sudo ln -sf /opt/homebrew/bin/npm
 ```
-
-* Copy the path that was reported from above and launch Visual Studio
-* Select menu Visual Studio/Preferences...
-* Select External Tools
-* Click Add
 
 #### Go and Powerline Go (optional)
 
