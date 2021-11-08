@@ -11,7 +11,7 @@ With the exception of Visual Studio, .Net, and PGAdmin all software runs nativel
 
 * Xcode, Homebrew, and Bash
 * Chrome
-* .Net Core 5.0 and EF tooling
+* .Net and EF tooling
 * Node
 * Docker
 * VS Code
@@ -57,7 +57,7 @@ chsh -s /opt/homebrew/bin/bash
 brew install --cask google-chrome
 ```
 
-### .Net Core
+### .Net and EF Tooling
 
 ```bash
 brew install --cask dotnet-sdk
