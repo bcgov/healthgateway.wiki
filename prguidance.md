@@ -1,32 +1,39 @@
 # Pull Request Review Guidelines
 
-A reviewer should examine the PR if a ready label has been added.
-Once ready, the reviewer should read the information below as well as supporting information like the Azure ticket to ensure they have a good understanding of the request.
+A reviewer should examine the PR once the ready label has been added.
 
-The reviewer should verify the following:
+Once ready, the reviewer should read the information below as well as supporting information like the Azure DevOps ticket to ensure they have a good understanding of the request.
 
-1. Is the PR template complete and accurate?
+## Items to Review
 
-    Confirm by reading all sections below.
+- The PR template is complete and accurate.
 
-1. Confirm the merge branch
+- The PR is set to merge into the appropriate branch.
 
-    A normal feature should merge into the feature branch and then when complete into dev.  A bug should generally merge into the Dev branch.  Exceptions for hotfix and sprint merges do occur and the target would then be Master.
+    - Task branches should generally merge into a feature branch for the user story. Feature branches should merge into dev once all tasks are completed.  Bugs should merge into the dev branch. Exceptions for hotfixes and end-of-sprint merges do occur and the target would then be master.
 
-1. Do the code commits have an appropriate comment and include linkage to the azure ticket by including a reference to "AB#nnnn"?
+- The commit messages appropriately describe the changes and link to the relevant Azure DevOps ticket by including a reference to "AB#nnnnn".
 
-1. Review the Code Changes
+- The changes fulfill the story's acceptance criteria or resolve the issue identified in the bug report on Azure DevOps, as appropriate.
 
-    1. Do the changes match the description?
+    - Changes not directly related to the task requirements need to be documented on the PR and on the Azure DevOps ticket.
 
-        The code commits should reflect the documented description and nothing more.  If additional changes are included the reviewer should call these out and request that the developer document the changes in Azure and in the description or remove the changed code.
+- The changes do not break compilation and/or unit or functional tests, unless other work items exist to address these specifically.
 
-    1. Useful tips
+- The changes work as intended and do not introduce problems.
 
-        * Any obvious errors or omissions?
-        * Does the code match the style of other similar work?
-        * Is the code easy to understand?
-        * Is the code well documented?
-        * DB Migrations are appropriate?
+- The changes do not introduce obvious performance issues.
 
-If the Answer to any of the questions above is No, then a request for change should be the result of the review.
+- The changes adhere to the team's documented [Coding Standards](https://github.com/bcgov/healthgateway/wiki/standards).
+
+- The changes are well-documented and match the style of other similar work.
+
+- The changes can be easily understood and allow for future enhancements without major refactoring.
+
+    - Readability is preferred over "clever code".
+
+- The reasoning for changes is clearly articulated.
+
+    - Disagreements should be arbitrated by a third developer.
+
+If the pull request does not meet these criteria, the reviewer should request changes.
