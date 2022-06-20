@@ -1,5 +1,9 @@
 # Job Scheduler
 
+## Prerequisite
+
+The Patient service needs to be [configured](./patient.md).
+
 ## Job Scheduler Configuration
 
 ```bash
@@ -11,9 +15,11 @@ Add the following text:
 
 ```bash
 {
-  "OpenIdConnect": {
-    "ClientSecret": "[Ask team for Client Secret]"
-  }
+    "ClientAuthentication": {
+        "ClientSecret": "[Ask team for Client Secret]",
+        "Username": "[Ask team for Client username]",
+        "Password": "[Ask team for Client password]"
+    }
 }
 ```
 

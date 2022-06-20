@@ -100,11 +100,7 @@ PostgreSQL init process complete; ready for start up.
 
 Configure the database
 
-```bash
-docker exec -it gatewaydb psql --username=postgres --dbname postgres -a -f /scripts/SetupDevDB.sql
-```
-
-Run the initial migrations to create the database tables and other objects:
+Run the initial migrations to create new database tables and other objects:
 
 ```bash
 cd $GATEWAYHOME/Apps/DBMaintainer
@@ -136,6 +132,6 @@ if successful close PGAdmin.
 ## Configure the Application
 
 If using VS Code open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
-If using Visual Studio 2019, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
+If using Visual Studio 2022 or JetBrains Rider, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
 
 Review each application in [section 5](Home) of the main Wiki to configure individual applications.

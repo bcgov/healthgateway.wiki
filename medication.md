@@ -6,33 +6,13 @@ The Medication project provides web APIs for:
 * Filled Prescription information
 * OpenAPI documentation for implemented APIs
 
+## Prerequisite
+
+The Patient service needs to be [configured](./patient.md).
+
 ## Medication Service Configuration
 
-You will need your IDIR to download the Client Registries Auth [zip package](https://hlth.sp.gov.bc.ca/sites/EHLTH/ihit/HSIMIT/Gateway%20Shared%20Folder/00.%20Health%20Gateway%20Agile/zz.%20Protected/HGWAY_HI1.zip).  
-
-Unzip to a secure location on your local machine.
-
-Create a local appsettings file:
-
-```bash
-cd $GATEWAYHOME/Apps/Medication/src/
-code appsettings.local.json
-```
-
-Add the following text:
-
-```bash
-{
-    "PatientService": {
-      "ClientRegistry":{
-        "ClientCertificate": {
-          "Path": "[YOUR PATH]/HGWAY_HI1.pfx",
-          "Password": "[Ask team for password]"
-        }
-      }
-    }
-}
-```
+No special configuration required at this time.
 
 ## Run Medication Service
 

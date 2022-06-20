@@ -2,6 +2,10 @@
 
 The Immunization project provides Immunization data in the form of a Web API with OpenAPI documentation.
 
+## Prerequisite
+
+The Patient service needs to be [configured](./patient.md).
+
 ## Immunization Service Configuration
 
 ```bash
@@ -9,13 +13,21 @@ cd $GATEWAYHOME/Apps/Immunization/src/
 code appsetttings.local.json
 ```
 
-Create an empty override file
+Add the following text:
 
 ```bash
 {
-
+    "ClientAuthentication": {
+        "ClientSecret": "[Ask team for Client Secret]",
+        "Username": "[Ask team for Client username]",
+        "Password": "[Ask team for Client password]"
+    }
 }
 ```
+
+save the file.
+
+Note:  Laboratory uses a copy of the exact same file.
 
 ## Run Immunization Service
 

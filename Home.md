@@ -11,20 +11,22 @@
     * [PR Review Guidance](PRguidance)
     * [Static Analysis](sonarcloud)
 
+3. Workstation Setup
 
-3. Workstation Setup 
- * [Windows](Windows)
- * [Mac](Mac)
- * [Linux](Linux)
+    * [Windows](Windows)
+    * [Mac](Mac)
+    * [Linux](Linux)
 
 4. [General Setup](Configuration)
 
 5. Applications Overview and Configuration
- * [WebClient](webclient)
- * [JobScheduler](jobscheduler)
- * [AdminWebClient](adminwebclient)
- * [Patient](patient)
- * [Medication](medication)
- * [Immunization](immunization)
- * [Laboratory](laboratory)
- * [Enounter](encounter)
+
+    * [Patient](patient)
+    * [JobScheduler](jobscheduler)
+    * [WebClient](webclient)
+    * [GatewayApi](gatewayapi)
+    * [AdminWebClient](adminwebclient)
+    * [Medication](medication)
+    * [Immunization](immunization)
+    * [Laboratory](laboratory)
+    * [Enounter](encounter)

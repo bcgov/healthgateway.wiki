@@ -4,26 +4,48 @@ The Patient project provides Web APIs specific to the patient.  Currently only H
 
 ## Patient Service Configuration
 
+### Secrets Configuration
+
+You will need to obtain a current secrets file from a team member.
+
+On MacOs/Linux perform the following
+
+```bash
+mkdir -p ~/.microsoft/usersecrets/84e2fe9a-a1f5-4de7-bef6-4518a33fa8b9
+cp [PATH TO SECRETS]/secrets.json ~/.microsoft/usersecrets/84e2fe9a-a1f5-4de7-bef6-4518a33fa8b9
+```
+
+On Windows, create the following folder path
+
+```console
+%APPDATA%\Microsoft\UserSecrets\84e2fe9a-a1f5-4de7-bef6-4518a33fa8b9\secrets.json
+```
+
+and then copy the secrets file into that folder.
+
+To verify the secrets file has been created properly
+
+```console
+cd $GATEWAYHOME/Apps/Patient/src/
+dotnet user-secrets list
+```
+
+Which should display a flattened list of secrets.
+
+### Certificate installation
+
 You will need your IDIR to download the Client Registries Auth [zip package](https://hlth.sp.gov.bc.ca/sites/EHLTH/ihit/HSIMIT/Gateway%20Shared%20Folder/00.%20Health%20Gateway%20Agile/zz.%20Protected/HGWAY_HI1.zip).  
 
 Unzip to a secure location on your local machine.
 
-Create a local appsettings file:
+Edit the project secrets file and update the ClientCertificate path to the appropriate location
 
-```bash
-cd $GATEWAYHOME/Apps/Patient/src/
-code appsettings.local.json
-```
-
-Add the following text:
-
-```bash
+```console
 {
     "PatientService": {
       "ClientRegistry":{
         "ClientCertificate": {
           "Path": "[YOUR PATH]/HGWAY_HI1.pfx",
-          "Password": "[Ask team for password]"
         }
       }
     }

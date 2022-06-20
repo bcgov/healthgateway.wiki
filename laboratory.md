@@ -2,20 +2,32 @@
 
 The Laboratory project provides labs data (including Covid tersting) in the form of a Web API with OpenAPI documentation.
 
+## Prerequisite
+
+The Patient service needs to be [configured](./patient.md).
+
 ## Laboratory Service Configuration
 
 ```bash
-cd $GATEWAYHOME/Apps/Immunization/src/
+cd $GATEWAYHOME/Apps/Laboratory/src/
 code appsetttings.local.json
 ```
 
-Create an empty override file
+Add the following text:
 
 ```bash
 {
-
+    "ClientAuthentication": {
+        "ClientSecret": "[Ask team for Client Secret]",
+        "Username": "[Ask team for Client username]",
+        "Password": "[Ask team for Client password]"
+    }
 }
 ```
+
+save the file.
+
+Note:  Immunization uses a copy of the exact same file.
 
 ## Run Laboratory Service
 

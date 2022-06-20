@@ -6,7 +6,6 @@
 * i7 or higher processor and 16GB of RAM.
 * On an Apple Silicon Mac you will need to install Rosetta 2.
 
-With the exception of Visual Studio, .Net, and PGAdmin all software runs natively under Apple Silicon.
 ## Software Install
 
 * Xcode, Homebrew, and Bash
@@ -76,7 +75,8 @@ brew install node
 brew install --cask docker
 ```
 
-Start Docker from the launchpad and click Open on the prompt which states 
+Start Docker from the launchpad and click Open on the prompt which states
+
 * Docker is an app downloaded from the Internet...
 
 Docker will then prompt you with

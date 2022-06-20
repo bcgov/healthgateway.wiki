@@ -1,46 +1,12 @@
 # WebClient
 
+## Prerequisite
+
+The Patient service needs to be [configured](./patient.md).
+
 ## WebClient Configuration
 
-You will need your IDIR to download the Client Registries Auth [zip package](https://hlth.sp.gov.bc.ca/sites/EHLTH/ihit/HSIMIT/Gateway%20Shared%20Folder/00.%20Health%20Gateway%20Agile/zz.%20Protected/HGWAY_HI1.zip).  
-
-Unzip to a secure location on your local machine.
-
-Create a local appsettings file:
-
-```bash
-cd $GATEWAYHOME/Apps/Medication/src/
-code appsettings.local.json
-```
-
-Add the following text:
-
-```bash
-{
-    "ContentSecurityPolicy": {
-      "connect-src": "https://spt.apps.gov.bc.ca/com.snowplowanalytics.snowplow/tp2 https://dev.oidc.gov.bc.ca/ http://localhost:*/  http://[YOUR IP]]:*/ ws://[YOUR IP]]:*/",
-      "frame-src": "https://dev.oidc.gov.bc.ca/"
-    },
-    "PatientService": {
-      "ClientRegistry":{
-        "ClientCertificate": {
-          "Path": "[YOUR PATH]/HGWAY_HI1.pfx",
-          "Password": "[Ask team for password]"
-        }
-      }
-    }
-}
-```
-
-Add the following text, changing [YOUR IP] to your actual IP.
-
-```bash
-{
-
-}
-```
-
-Save the file.
+No special configuration required at this time.
 
 ## Run WebClient
 
