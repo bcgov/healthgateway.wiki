@@ -1,33 +1,12 @@
 # General Setup
 
-Once you have workstation configured, you will have to perform some configuration steps to get a working Health Gateway development environment.
+Once you have your workstation configured, you will have to perform some additional steps to get a working Health Gateway development environment.
 
-* VS Code Extensions
-* Acquiring the Health Gateway code
-* Creating the Database
+* Acquire the Health Gateway Code
+* Set Up the Database
+* Configure the Application
 
-## VS Code Extensions
-
-You may want to run VS Code and add one or more of the following extensions:
-
-* Auto Close Tag
-* Auto Rename Tag
-* Beautify
-* Bracket Pair Colorizer 2
-* C#
-* Docker
-* ESLint
-* GitLens
-* Jest
-* Markdown Preview Enhanced
-* markdownlint
-* Material Theme
-* Material Theme Icons
-* npm
-* Prettier
-* Remote - WSL
-
-## Acquiring the Health Gateway code
+## Acquire the Health Gateway Code
 
 Open an Ubuntu 20.04 terminal, Windows command window or Mac Terminal/iTerm window.  
 Navigate to a location where you want the application files to be created or create a new directory which will be referenced as $GATEWAYHOME going forward.
@@ -36,8 +15,9 @@ Navigate to a location where you want the application files to be created or cre
 git clone https://github.com/bcgov/healthgateway.git
 cd healthgateway
 ```
+## Set Up the Database
 
-## Create the Database
+### Create the Database
 
 From the healthgateway folder navigate to Tools/Dev/Postgres and start the DB:
 
@@ -98,7 +78,7 @@ PostgreSQL init process complete; ready for start up.
 2020-07-21 22:28:10.572 UTC [1] LOG:  database system is ready to accept connections
 ```
 
-Configure the database
+### Configure the database
 
 Run the initial migrations to create new database tables and other objects:
 
@@ -109,7 +89,7 @@ dotnet ef database update --project "../Database/src"
 
 Ensure no errors have occurred.
 
-Launch PGAdmin and if its the first time running it then set a master password of your choice.
+Launch pgAdmin and if its the first time running it then set a master password of your choice.
 
 Create a new configuration by:
 
@@ -127,11 +107,31 @@ Create a new configuration by:
 
 You should be able to connect to the database.  Confirm the Health Gateway tables exist by navigating to Servers/HealthGateway (local)/Databases (2)/gateway/Schemas/gateway/Tables  
 
-if successful close PGAdmin.
+If successful, close pgAdmin.
 
 ## Configure the Application
 
-If using VS Code open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
+If using VS Code, open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
 If using Visual Studio 2022 or JetBrains Rider, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
 
-Review each application in [section 5](Home) of the main Wiki to configure individual applications.
+Review each item in [section 5](Home) of the main Wiki to configure the individual projects.
+
+### VS Code Extensions
+
+These extensions are recommended for working with the Vue front-end projects:
+
+* Auto Close Tag
+* Auto Import
+* Auto Rename Tag
+* ESLint
+* GitLens
+* Markdown Preview Enhanced
+* markdownlint
+* Prettier
+* SonarLint
+* Vetur
+
+These extensions can be used to customize the appearance of VS Code:
+
+* Community Material Theme
+* Material Theme Icons
