@@ -14,7 +14,7 @@ Using this '.env.local' file will allow developers to utilize refresh without ha
 
 ```bash
 cd $GATEWAYHOME/Apps/WebClient/src/ClientApp/
-npm run serve
+code .env.local
 ```
 
 <img width="1090" alt="env-local" src="https://user-images.githubusercontent.com/58790456/180286055-6d2c14b4-3cc4-4394-be5c-aeb22e570852.png">
