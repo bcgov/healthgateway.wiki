@@ -21,6 +21,7 @@ Add the following text:
 ```bash
 VUE_APP_CONFIG_INTEGRITY=false
 ```
+Save the file.
 
 ## Run WebClient
 
