@@ -6,9 +6,7 @@ The Patient service needs to be [configured](./patient.md).
 
 ## WebClient Configuration
 
-No special configuration required at this time.
-
-In order for web application to refresh without having to restart the server when developing locally, a local environment file i.e., '.env.local' will need to be created in the project's root directory.
+In order to make changes and then have the web application to refresh without having to restart the server when developing locally, a local environment file i.e., '.env.local' will need to be created in the project's root directory.
 
 The VUE environment variable defined in the local environment file will disable 'Integrity' in VUE config file. When working locally. Integrity will be disabled.
 
