@@ -16,6 +16,12 @@ Using this '.env.local' file will allow developers to utilize refresh without ha
 cd $GATEWAYHOME/Apps/WebClient/src/ClientApp/
 code .env.local
 ```
+Add the following text:
+
+```bash
+VUE_APP_CONFIG_INTEGRITY=false
+```
+
 
 <img width="1090" alt="env-local" src="https://user-images.githubusercontent.com/58790456/180286055-6d2c14b4-3cc4-4394-be5c-aeb22e570852.png">
 
