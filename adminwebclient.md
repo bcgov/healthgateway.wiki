@@ -25,6 +25,24 @@ Add the following text:
 
 Save the file and make sure to replace [YOUR IP] with your local IPV4 address. Get a Client Secret from the Health Gateway team.
 
+In order to make changes and then have the admin web client application to refresh without having to restart the server when developing locally, a local environment file i.e., '.env.local' will need to be created in the project's root directory.
+
+The VUE environment variable defined in the local environment file will disable 'Integrity' in VUE config file. When working locally. Integrity will be disabled.
+
+Using this '.env.local' file will allow developers to utilize refresh without having to restart the server. Do not check in this file. Please create one for local use. This file has been applied to git ignore.
+
+```bash
+cd $GATEWAYHOME/Apps/AdminWebClient/src/ClientApp/
+code .env.local
+```
+Add the following text:
+
+```bash
+VUE_APP_CONFIG_INTEGRITY=false
+```
+
+Save the file.
+
 ## Run Admin WebClient
 
 ### Command line
