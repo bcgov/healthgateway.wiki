@@ -22,9 +22,6 @@ Add the following text:
 VUE_APP_CONFIG_INTEGRITY=false
 ```
 
-
-<img width="1090" alt="env-local" src="https://user-images.githubusercontent.com/58790456/180286055-6d2c14b4-3cc4-4394-be5c-aeb22e570852.png">
-
 ## Run WebClient
 
 ### Command line
