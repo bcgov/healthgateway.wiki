@@ -12,13 +12,13 @@
  * [Windows](Windows)
  * [Mac](Mac)
  * [Linux](Linux)
- * IDE Configuration
+4. IDE Configuration
    * [JetBrains Rider](rider)
     * [VS 2022 Win](vswin)
     * [VS 2022 Mac](vsmac)
     * [VS Code](vscode)
-4. [General Setup](Configuration)
-5. Application Config
+5. [General Setup](Configuration)
+6. Application Config
   * [WebClient](webclient)
   * [Medication](medication)
   * [Encounter](encounter)
@@ -27,5 +27,5 @@
   * [Patient](patient)
   * [JobScheduler](jobscheduler)
   * [AdminWebClient](adminwebclient)
-6. RedHat SSO Authorization Server
+7. RedHat SSO Authorization Server
   * [Keycloak Configuration](Keycloak-Configuration)
