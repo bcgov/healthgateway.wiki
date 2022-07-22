@@ -1,5 +1,35 @@
 # JetBrains Rider Configuration
 
+## Copyright Header
+
+Health Gateway code analysers will warn locally and fail the build if the copyright header is not included on all files.  Rider has a convienent mechanism to include the copyright.  
+
+1\. Press ⌃⌥S or choose File | Settings (Windows and Linux) or JetBrains Rider | Preferences (macOS) from the menu , then choose Editor | File Header Template on the left.
+
+2\. In the File Header Text area, insert the Health Gateway copyright text
+
+```code
+-------------------------------------------------------------------------
+ Copyright © 2019 Province of British Columbia
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+ http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-------------------------------------------------------------------------
+```
+
+3\.  Optionally, to surround the file header with a region, enter the name of the region in the Embrace File Header into Region with Name field.
+
+4\.  Click Save in the Settings dialog to apply the modifications and let JetBrains Rider choose where to save them, or save the modifications to a specific settings layer using the Save To list. For more information, see layer-based settings.
+
 ## Code Formatting in JetBrains Rider
 
 If using JetBrains Rider, you can use a code cleanup action to format C# and Razor files according to the project's code style. You can have Rider automatically perform this action whenever the file is manually saved.
