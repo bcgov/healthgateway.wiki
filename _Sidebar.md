@@ -12,8 +12,11 @@
  * [Windows](Windows)
  * [Mac](Mac)
  * [Linux](Linux)
- * [IDE Configuration]()
+ * IDE Configuration
    * [JetBrains Rider](rider)
+    * [VS 2022 Win](vswin)
+    * [VS 2022 Mac](vsmac)
+    * [VS Code](vscode)
 4. [General Setup](Configuration)
 5. Application Config
   * [WebClient](webclient)

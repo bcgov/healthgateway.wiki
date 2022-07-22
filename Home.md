@@ -19,7 +19,13 @@
 
 4. [General Setup](Configuration)
 
-5. Applications Overview and Configuration
+5. IDE Configuration
+     * [Rider](rider)
+     * [Visual Studio 2022 - Windows](vswin)
+     * [Visual Studio 2022 - Mac](vsmac)
+     * [VS Code](vscode)
+
+6. Applications Overview and Configuration
 
     * [Patient](patient)
     * [JobScheduler](jobscheduler)
