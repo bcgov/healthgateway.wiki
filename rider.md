@@ -24,8 +24,20 @@ If you click the "All actions on save..." link, you'll be returned to the settin
 
 After opening the solution file, Rider will have run configurations created for each of the individual applications.  During normal development, more than 1 project will need to be run at the same time.  In order to do this you must create a compound run configuration by going to Run/Edit Configurations:
 
+<img width="1130" alt="image" src="https://user-images.githubusercontent.com/51342761/180368365-c143afbb-2282-4b23-a1de-28514ebe0a6b.png">
+
 Then selecting Compound on the left nav and then clicking Add new run configuration on the main panel
 
-Give the Compound Configuration a name (HealthGateway) and click the + on the left of the main panel and select a project.
+<img width="963" alt="image" src="https://user-images.githubusercontent.com/51342761/180368565-976c81d3-498a-47bb-bff3-0dd45abe78d4.png">
+
+<img width="963" alt="image" src="https://user-images.githubusercontent.com/51342761/180368595-19d8706a-b8df-4cd7-af89-df525778a6fc.png">
+
+Give the Compound Configuration a name (HG Compound) and click the + on the left of the main panel and select a project.
+
+<img width="963" alt="image" src="https://user-images.githubusercontent.com/51342761/180368741-8f9073cd-5e4f-4b8a-90fc-0d9f95989a2d.png">
+
+<img width="963" alt="image" src="https://user-images.githubusercontent.com/51342761/180368788-b90b2342-df24-48ef-8ee0-231d4ab36d22.png">
+
+You will not have to customize any of the individual applications.
 
 Repeat this process to add additional projects or new Run configurations.
