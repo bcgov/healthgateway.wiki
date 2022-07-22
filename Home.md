@@ -1,4 +1,4 @@
-# Developer Documentation
+# Health Gateway Technical Documentation
 
 1. [Architecture](Architecture)
    * [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)

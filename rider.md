@@ -19,3 +19,13 @@ To perform the eslint --fix action, you'll need to enable ESLint integration in 
 If you click the "All actions on save..." link, you'll be returned to the settings page and you should now see both actions enabled.
 
 ![actions-on-save-complete](https://user-images.githubusercontent.com/16570293/179639092-068afdbe-e1fc-4a96-9118-626fe17c8ac1.png)
+
+## Run Configurations
+
+After opening the solution file, Rider will have run configurations created for each of the individual applications.  During normal development, more than 1 project will need to be run at the same time.  In order to do this you must create a compound run configuration by going to Run/Edit Configurations:
+
+Then selecting Compound on the left nav and then clicking Add new run configuration on the main panel
+
+Give the Compound Configuration a name (HealthGateway) and click the + on the left of the main panel and select a project.
+
+Repeat this process to add additional projects or new Run configurations.
