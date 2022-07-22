@@ -12,6 +12,8 @@
  * [Windows](Windows)
  * [Mac](Mac)
  * [Linux](Linux)
+ * [IDE Configuration]()
+   * [JetBrains Rider](rider)
 4. [General Setup](Configuration)
 5. Application Config
   * [WebClient](webclient)
