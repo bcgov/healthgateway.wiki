@@ -20,7 +20,7 @@
 4. [General Setup](Configuration)
 
 5. IDE Configuration
-     * [Rider](rider)
+     * [JetBrains Rider](rider)
      * [Visual Studio 2022 - Windows](vswin)
      * [Visual Studio 2022 - Mac](vsmac)
      * [VS Code](vscode)
