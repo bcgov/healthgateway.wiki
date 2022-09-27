@@ -12,7 +12,7 @@ These extensions are recommended for working with the Vue front-end projects and
 * Markdown Preview Enhanced
 * markdownlint
 * Prettier
-* Vetur
+* Vue Language Features (Volar)
 
 These extensions can be added separately to customize the appearance of VS Code:
 
