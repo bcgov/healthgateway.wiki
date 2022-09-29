@@ -35,4 +35,4 @@
     * [Medication](medication)
     * [Immunization](immunization)
     * [Laboratory](laboratory)
-    * [Enounter](encounter)
+    * [Encounter](encounter)
