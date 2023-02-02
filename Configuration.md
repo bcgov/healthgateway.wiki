@@ -109,6 +109,10 @@ You should be able to connect to the database.  Confirm the Health Gateway table
 
 If successful, close pgAdmin.
 
+## Seed the database
+
+Run using pgAdmin or any other tool the script `Testing/functional/tests/cypress/db/seed.sql`
+
 ## Configure the Application
 
 If using VS Code, open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
