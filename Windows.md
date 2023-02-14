@@ -167,18 +167,18 @@ choco install nodejs-lts -y
 
 Open a Windows PowerShell as an Administrator and execute the installer for VS 2019 Community or Enterprise (if you're licensed):
 
-VS 2019 Community
+VS 2022 Community
 
 ````powershell
-choco install visualstudio2019community --package-parameters "--add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Component.GitHub.VisualStudio --includeRecommended" -y
+choco install visualstudio2022community --package-parameters "--add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Component.GitHub.VisualStudio --includeRecommended" -y
 ````
 
 or
 
-VS 2019 Enterprise
+VS 2022 Enterprise
 
 ````powershell
-choco install visualstudio2019enterprise --package-parameters "--add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Component.GitHub.VisualStudio --includeRecommended" -y
+choco install visualstudio2022enterprise --package-parameters "--add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Component.GitHub.VisualStudio --includeRecommended" -y
 ````
 
 ### Next Steps
