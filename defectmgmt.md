@@ -15,7 +15,7 @@ The defect should be left unassigned and should be put into the current Sprint f
 
 Once a bug has been created in Azure DevOps, the Health Gateway Product Owner will review the bug, validate uniquness and bring it to the team grooming ceremony for triage.  
 
-During triage, the bug will have its severity verified, its priority accessed, and an estimate added.  The bug will either be left in the Sprint for
+During triage, the bug will have its severity verified, its priority assessed, and an estimate added.  The bug will either be left in the Sprint for
 
 1) Immediate work if the Severity/Priority warrant it
 1) Potential Sprint work once committed work is delivered
