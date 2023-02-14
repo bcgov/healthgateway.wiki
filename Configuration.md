@@ -80,7 +80,16 @@ PostgreSQL init process complete; ready for start up.
 
 ### Configure the database
 
-Run the initial migrations to create new database tables and other objects:
+In order to run the next steps:
+1. Contact a team member for the projects development user secrets, a new configuration option .NET 6.
+2. At the time of writing many of the initial migrations have been performed during the `docker-compose up`, being executed which includes executing scripts under `$GATEWAYHOME/Tools/Dev/Postgres/init`.
+3. Please ensure that you still perform the following step to be sure that all migrations to date are run.
+4. If you are using JetBrains Rider IDE, perform the following steps to add the user secrets:
+    * right click on the DBMaintainer project and select Tools/.NET User Secrets
+    * This will create a secrets.json file (for windows this will be created at %AppData%\Roaming\Microsoft\UserSecrets\{Assembly GUID}\settings.json)
+    * Paste in the secrets received from the responsible team member (Ensure that the value is valid JSON, some values may need to be wrapped in `""`).
+
+Run migrations to ensure database tables and other objects are up to date:
 
 ```bash
 cd $GATEWAYHOME/Apps/DBMaintainer
@@ -100,8 +109,8 @@ Create a new configuration by:
   * Connection
     * Hostname/address: localhost
     * Maintenance database: postgres
-    * Username: gateway
-    * Password: passw0rd
+    * Username: {Available from user secrets connectionStrings section}
+    * Password: {Available from user secrets connectionStrings section}
     * Save password? checked
 * Click Save
 
@@ -118,4 +127,4 @@ Run using pgAdmin or any other tool the script `Testing/functional/tests/cypress
 If using VS Code, open the workspace file located at $GATEWAYHOME/Apps/HealthGateway.code-workspace  
 If using Visual Studio 2022 or JetBrains Rider, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
 
-Review each item in [section 5](Home) of the main Wiki to configure the individual projects.
+Review each item in [section 7](Home) of the main Wiki to configure the individual projects.
