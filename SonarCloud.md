@@ -7,6 +7,8 @@
 ### Install sonarscanner:
 * `dotnet tool install --global dotnet-sonarscanner --version 5.2.0`
 
+one can more versions from: [SonarScanner for .NET](https://docs.sonarqube.org/9.6/analyzing-source-code/scanners/sonarscanner-for-dotnet/) for later versions a fresh .NET SDK 7 install requires `5.11`
+
 ### Create an account on [SonarCloud](https://sonarcloud.io).
 
 ### Create your own organization and project, make notes of the keys you created.
