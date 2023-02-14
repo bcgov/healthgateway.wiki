@@ -65,6 +65,10 @@ Open a Windows PowerShell as an Administrator and execute the following:
 choco install pgadmin4 -y
 ```
 
+> **NOTE:** you may experience a failure while installing with an error referring to a missing file on pgAdmin's ftp server. This failure is between chocolatey and pgAdmin where older versions of pgAdmin are deleted from the ftp servers however chocolatey package references are not up to date or not yet approved, which attempts to install an older approved version.
+> 
+> A workaround is to navigate to the ftp server noted in the error message (remove the specific file reference) and search for an existing version that can then be installed using `choco install pgadmin 4 --version={yourChosen.Version} --pre` This should get you up and running.
+
 ### Optional Software
 
 * Microsoft Cascadia Code fonts
