@@ -44,4 +44,4 @@
 * [Keycloak Configuration](Keycloak-Configuration)
 
 8\. Known Issues
-* [Firefox](Firefox_issues)
+* [Firefox](Firefox-Issues)
