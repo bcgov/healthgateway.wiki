@@ -38,3 +38,5 @@
     * [Immunization](immunization)
     * [Laboratory](laboratory)
     * [Encounter](encounter)
+1. Known Issues
+ * [Firefox](Firefox_issues)
