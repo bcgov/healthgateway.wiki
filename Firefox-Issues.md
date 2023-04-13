@@ -1,5 +1,4 @@
-## Firefox Browser - Known issues
-### Running WebClient locally
+## Running WebClient locally
 Firefox has introduced [Dynamic State Partitioning](https://developer.mozilla.org/en-US/docs/Web/Privacy/State_Partitioning), which helps reduce the tracking of users across websites. This feature is enabled by default in Firefox and will cause the WebClient to not work properly while running a local instance.
 
 Dynamic State Partitioning restricts the local instance of the website from correctly working with the KeyCloak cookies and it appears as if the site become unauthenticated every few seconds.
