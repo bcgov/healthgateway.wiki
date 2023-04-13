@@ -70,3 +70,6 @@ npm run serve
 * Authenticate with Virtual BC Services Card
 * You will see a banner Error.  
 * You should be able to Add/Edit/Delete Notes.
+
+## Related Issues:
+1. [Firefox Issues](Firefox-Issues) - KeyCloak operation while developing locally, requires additional configuration.
