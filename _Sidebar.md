@@ -42,3 +42,6 @@
 7\. RedHat SSO Authorization Server
 
 * [Keycloak Configuration](Keycloak-Configuration)
+
+8\. Known Issues
+* [Firefox](Firefox_issues)
