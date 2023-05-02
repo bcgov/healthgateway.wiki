@@ -128,3 +128,9 @@ If using VS Code, open the workspace file located at $GATEWAYHOME/Apps/HealthGat
 If using Visual Studio 2022 or JetBrains Rider, open the solution file located at $GATEWAYHOME/Apps/HealthGateway.sln  
 
 Review each item in [section 7](Home) of the main Wiki to configure the individual projects.
+
+## Other Tools
+
+To install OpenShift tools log into the OpenShift Console via [Silver](http://console.apps.silver.devops.gov.bc.ca/command-line-tools) or [Gold](http://console.apps.gold.devops.gov.bc.ca/command-line-tools) and navigate to the oc - OpenShift Command Line Interface (CLI) section.  
+
+Select the appropriate binary for your OS and place into a folder on your executable path.  
