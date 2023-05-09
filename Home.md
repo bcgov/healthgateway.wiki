@@ -38,5 +38,8 @@
     * [Immunization](immunization)
     * [Laboratory](laboratory)
     * [Encounter](encounter)
+
 1. Known Issues
     * [Firefox](Firefox-Issues)
+
+1. [Vue Composition API Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API-Migration-Guide)
