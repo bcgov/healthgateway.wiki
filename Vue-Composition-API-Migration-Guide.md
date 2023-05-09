@@ -8,28 +8,28 @@ The `<script lang="ts">` block will need to change to `<script setup lang="ts">`
 
 ### Essential
 
-- Child Components
-- Emitting Custom Events
-- Getters
-- Lifecycle Events
-- Properties and Functions
-- Props
-- Vuex Actions and Getters
-- Watchers
+- [Child Components](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Child-Components)
+- [Emitting Custom Events](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Emitting-Custom-Events)
+- [Getters](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Getters)
+- [Lifecycle Events](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Lifecycle-Events)
+- [Properties and Functions](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Properties-and-Functions)
+- [Props](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Props)
+- [Vuex Actions and Getters](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Vuex-Actions-and-Getters)
+- [Watchers](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Watchers)
 
 ### Supplementary
 
-- Inheriting Attributes
-- Listeners (this.$listeners)
-- nextTick (this.$nextTick)
-- Refs (this.$refs)
-- Routing (this.$route, this.$router)
-- Slots (this.$slots)
+- [Inheriting Attributes](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Inheriting-Attributes)
+- [Listeners (this.$listeners)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Listeners)
+- [nextTick (this.$nextTick)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-nextTick)
+- [Refs (this.$refs)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Refs)
+- [Routing (this.$route, this.$router)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Routing)
+- [Slots (this.$slots)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Slots)
 
 ### Incomplete
 
-- Bootstrap Vue (this.$bvModal, this.$root.$emit)
-- Validation (this.$v)
+- [Bootstrap Vue (this.$bvModal, this.$root.$emit)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Bootstrap-Vue)
+- [Validation (this.$v)](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Validation)
 
 ## Documentation
 
