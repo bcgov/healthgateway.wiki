@@ -21,15 +21,11 @@ import { STORE_IDENTIFIER } from "@/plugins/inversify";
 import { IStoreProvider } from "@/services/interfaces";
 ```
 ```typescript
-const storeProvider = container.get<IStoreProvider>(
-    STORE_IDENTIFIER.StoreProvider
-);
+const storeProvider = container.get<IStoreProvider>(STORE_IDENTIFIER.StoreProvider);
 const store = storeProvider.getStore();
 ```
 ```typescript
-const isValidIdentityProvider = computed(
-    () => store.getters["user/isValidIdentityProvider"]
-);
+const isValidIdentityProvider = computed<boolean>(() => store.getters["user/isValidIdentityProvider"]);
 
 function setTooManyRequestsWarning(params: { key: string }): void {
     store.dispatch("errorBanner/setTooManyRequestsWarning", params);
@@ -37,6 +33,16 @@ function setTooManyRequestsWarning(params: { key: string }): void {
 ```
 
 ## Notes
+
+- The signatures for the action functions can be simplified, though this will require updating the callers to match.
+
+  ```typescript
+  function setTooManyRequestsWarning(key: string): void {
+      store.dispatch("errorBanner/setTooManyRequestsWarning", { key });
+  }
+  ```
+
+- If an action is only called once, the action function can be refactored away and `store.dispatch` can be called directly.
 
 - After migrating to Vue 3 and Vuex 4, `useStore()` will be available to simplify retrieval of the store.
 
@@ -47,15 +53,6 @@ function setTooManyRequestsWarning(params: { key: string }): void {
    ```typescript
   const store = useStore();
    ```
-   ```typescript
-  const isValidIdentityProvider = computed(
-      () => store.getters["user/isValidIdentityProvider"]
-  );
-
-  function setTooManyRequestsWarning(params: { key: string }): void {
-      store.dispatch("errorBanner/setTooManyRequestsWarning", params);
-  }
-  ```
 
 - After the migration, it will also be possible to supply correct typings for the store.
 
