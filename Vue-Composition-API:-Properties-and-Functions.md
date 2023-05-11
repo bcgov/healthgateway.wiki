@@ -25,6 +25,7 @@ function increment(): void {
 
 ## Notes
 
+- Since properties and functions are no longer accessed with the `this.` prefix, be sure to verify that no function parameters share the same names, as a conflict can lead to cryptic bugs.
 - `ref()` returns an object that wraps the desired type, allowing access through the `value` property.
 - The parameter passed to `ref()` is the initial value and is how the type is inferred.
 - Complex types can be specified via a generic argument.
