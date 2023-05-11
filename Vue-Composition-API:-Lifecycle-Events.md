@@ -13,7 +13,7 @@
 ## Composition API
 
 ```typescript
-import { onCreated, onMounted } from "vue";
+import { onMounted } from "vue";
 ```
 ```typescript
 // perform actions after component is created
