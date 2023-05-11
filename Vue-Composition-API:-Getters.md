@@ -23,7 +23,7 @@ const isFirstSlide = computed(() => slideIndex.value === 0);
 
 ## Notes
 
-- When converting getters, beware of naming conflicts with function parameters that may appear now that getters are no longer accessed with the `this.` prefix.
+- Since getters are no longer accessed with the `this.` prefix, be sure to verify that no function parameters share the same names, as a conflict can lead to cryptic bugs.
 
 ## Documentation
 
