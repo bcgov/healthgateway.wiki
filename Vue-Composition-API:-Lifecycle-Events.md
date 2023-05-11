@@ -16,9 +16,8 @@
 import { onCreated, onMounted } from "vue";
 ```
 ```typescript
-onCreated(() => {
-    // perform actions after component is created
-});
+// perform actions after component is created
+
 onMounted(() => {
     // perform actions after component is mounted
 });
@@ -26,6 +25,7 @@ onMounted(() => {
 
 ## Notes
 
+- Actions performed in `beforeCreate` and `created` events should now be executed directly within `<script setup>`.
 - The `beforeDestroy` event has been renamed to `beforeUnmount`.
 - The `destroyed` event has been renamed to `unmounted`.
 
