@@ -21,6 +21,10 @@ const slideIndex = ref(0);
 const isFirstSlide = computed(() => slideIndex.value === 0);
 ```
 
+## Notes
+
+- When converting getters, beware of naming conflicts with function parameters that may appear now that getters are no longer accessed with the `this.` prefix.
+
 ## Documentation
 
 - [computed()](https://vuejs.org/api/reactivity-core.html#computed)
