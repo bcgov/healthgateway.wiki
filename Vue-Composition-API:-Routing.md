@@ -12,7 +12,7 @@
 ## Composition API
 
 ```typescript
-import { useRoute, useRouter } from "vue-router";
+import { useRoute, useRouter } from "vue-composition-wrapper";
 ```
 ```typescript
 const route = useRoute();
@@ -26,6 +26,18 @@ function redirect(): void {
     router.push({ path });
 }
 ```
+
+## Notes
+
+- After migrating to Vue 3 and Vue Router 4, the "vue-composition-wrapper" package can be removed and `useRoute` and `useRouter` can be imported from "vue-router".
+
+  ```typescript
+  import { useRoute, useRouter } from "vue-router";
+  ```
+  ```typescript
+  const route = useRoute();
+  const router = useRouter();
+  ```
 
 ## Documentation
 
