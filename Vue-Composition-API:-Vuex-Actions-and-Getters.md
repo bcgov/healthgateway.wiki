@@ -15,14 +15,10 @@ import { Action, Getter } from "vuex-class";
 
 ```typescript
 import { computed } from "vue";
-
-import container from "@/plugins/container";
-import { STORE_IDENTIFIER } from "@/plugins/inversify";
-import { IStoreProvider } from "@/services/interfaces";
+import { useStore } from "vue-composition-wrapper";
 ```
 ```typescript
-const storeProvider = container.get<IStoreProvider>(STORE_IDENTIFIER.StoreProvider);
-const store = storeProvider.getStore();
+const store = useStore();
 ```
 ```typescript
 const isValidIdentityProvider = computed<boolean>(() => store.getters["user/isValidIdentityProvider"]);
@@ -44,10 +40,9 @@ function setTooManyRequestsWarning(params: { key: string }): void {
 
 - If an action is only called once, the action function can be refactored away and `store.dispatch` can be called directly.
 
-- After migrating to Vue 3 and Vuex 4, `useStore()` will be available to simplify retrieval of the store.
+- After migrating to Vue 3 and Vuex 4, the "vue-composition-wrapper" package can be removed and `useStore` can be imported from "vuex".
 
   ```typescript
-  import { computed } from "vue";
   import { useStore } from "vuex";
    ```
    ```typescript
