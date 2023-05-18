@@ -69,6 +69,7 @@ const store = useStore();
 
 ```
 const isLoading = ref(false);
+const laboratoryOrders = ref<LaboratoryOrder[]>([]);
 ```
 
 ### Template Refs
@@ -82,13 +83,17 @@ const idleModal = ref<InstanceType<typeof IdleComponent>>();
 ### Store Getters
 
 ```
+const isMobile = computed<boolean>(() => store.getters["isMobile"]);
 const user = computed<User>(() => store.getters["user/user"]);
 ```
 
 ### Other Computed Properties
 
 ```
-const isVaccineRecordDownloading = computed<boolean>(
+const isResourceCentreVisible = computed(() =>
+    currentPathMatches(dependentsPath, reportsPath, timelinePath)
+);
+const isVaccineRecordDownloading = computed(
     () => vaccineRecordState.value.status === LoadStatus.REQUESTED
 );
 ```
@@ -108,6 +113,11 @@ function setTooManyRequestsError(key: string): void {
 ```
 function formatDate(date: StringISODate): string {
     return DateWrapper.format(date);
+}
+
+function initializeResizeListener(): void {
+    window.addEventListener("resize", onResize);
+    onResize();
 }
 ```
 
