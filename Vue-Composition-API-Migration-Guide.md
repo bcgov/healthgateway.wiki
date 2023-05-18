@@ -4,6 +4,8 @@ The `<template>` section in most components shouldn't need to change at all.
 
 The `<script lang="ts">` block will need to change to `<script setup lang="ts">`. The examples below should cover how to convert the various items within.
 
+For suggestions on code organization, see [Suggested Script Structure](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API:-Suggested-Script-Structure).
+
 ## Examples
 
 ### Essential
