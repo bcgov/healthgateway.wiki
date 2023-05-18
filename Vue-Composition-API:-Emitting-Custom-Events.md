@@ -35,6 +35,10 @@ function onClose(): void {
 }
 ```
 
+## Notes
+
+- When an event name is not supplied to the `Emit()` decorator, it defaults to using the name of the function converted to kebab case. If you accidentally emit an event in camel case, e.g. `emit("onClose")`, it will not match an `@on-close` handler on a parent component (in Vue 2), so be sure to use kebab case during conversions.
+
 ## Documentation
 
 - [\<script setup\>](https://vuejs.org/api/sfc-script-setup.html)
