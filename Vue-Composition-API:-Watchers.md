@@ -30,9 +30,9 @@ watch(
   () => route.value.query,
   (value) => {
     if (value.registration === "success") {
-            router.replace({ query: {} });
-            appTourComponent.value?.showModal();
-        }
+      router.replace({ query: {} });
+      appTourComponent.value?.showModal();
+    }
 });
 ```
 
