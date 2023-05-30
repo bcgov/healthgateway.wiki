@@ -24,6 +24,17 @@ watch(ticketIsProcessed, (value: boolean) => {
     }
 });
 ```
+When watching complex objects, and the trigger should only be attached to changes of a particular property, such as `route.value.query` when using `useRoute()`. You can use a resolver function to target the property you're interested in watching.
+```typescript
+watch(
+  () => route.value.query,
+  (value) => {
+    if (value.registration === "success") {
+            router.replace({ query: {} });
+            appTourComponent.value?.showModal();
+        }
+});
+```
 
 ## Documentation
 
