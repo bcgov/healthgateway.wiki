@@ -43,3 +43,5 @@
     * [Firefox](Firefox-Issues)
 
 1. [Vue Composition API Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API-Migration-Guide)
+
+1. [Vuetify Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vuetify-Migration-Guide)
