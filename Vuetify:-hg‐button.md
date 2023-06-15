@@ -1,10 +1,13 @@
 ## General
 
-- Swap `<hg-button>` for `<HgButtonComponent>` (primary, secondary, danger, success, link variants).
+- primary, secondary, danger, success, and link variants:
+  - Swap `<hg-button>` for `<HgButtonComponent>`.
   - Using full names makes it easier to track down references.
-- Swap `<hg-button>` for `<HgIconButtonComponent>` (icon variants).
-- Stop using `<hg-button>` (carousel, nav variants).
-- Because it's easier to use imported components in Vue 3 with Composition API single-file components, instead of registering the component globally, import it in each file it is used.
+  - Because it's easier to use imported components in Vue 3 with Composition API single-file components, instead of registering the component globally, import it in each file it is used.
+- icon variants:
+  - Swap `<hg-button>` for `<HgIconButtonComponent>`.
+- carousel and nav variants:
+  - Stop using `<hg-button>`.
 
 ## Variants
 
