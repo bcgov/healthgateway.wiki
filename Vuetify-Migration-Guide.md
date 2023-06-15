@@ -1,6 +1,6 @@
 ## Introduction
 
-This page contains resources to assist in the front-end migration from VueBootstrap to Vuetify.
+This page contains resources to assist in the front-end migration from BootstrapVue to Vuetify.
 
 ## Components
 
