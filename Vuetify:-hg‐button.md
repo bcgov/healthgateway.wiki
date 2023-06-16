@@ -9,7 +9,7 @@
 - carousel and nav variants:
   - Stop using `<hg-button>`.
 
-## Variants
+## Variant
 
 ### primary
 
@@ -45,4 +45,12 @@
 
 ```
 <HgButtonComponent variant="link" color="error">
+```
+
+## Size
+
+### small
+
+```
+<HgButtonComponent size="small">
 ```
