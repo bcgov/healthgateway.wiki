@@ -10,7 +10,7 @@ This means the following:
 In the interest of shared terminology we'll continue using the terminology.
 
 ## How to combine
-mutations are often written as setter functions to assist in wrapping some common mutation logic. Any name conflicts with actions, the action should retain the name and the setter should be updated. This is due to the need to keep implementations of the new store more straight forward in code.
+mutations are often written as setter functions to assist in wrapping some common mutation logic. Any name conflicts with actions, the action should retain the name and the setter should be updated. This is will reduce the complexity in updating the component logic and most of the store is consumed in the form of getters and actions and not direct calls to mutations.
 
 // more to come.
 
