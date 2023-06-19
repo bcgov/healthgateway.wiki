@@ -209,7 +209,7 @@ return {
 
 A direct conversion would follow this pattern:
 
-- state properties becomes refs
+- state properties become refs
 - getters become computed refs
 - mutations become functions
 - actions become functions
