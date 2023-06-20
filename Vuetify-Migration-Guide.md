@@ -8,3 +8,4 @@ This page contains resources to assist in the front-end migration from Bootstrap
 - [hg-button (HgIconButtonComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-hg‐button-(HgIconButtonComponent))
 - [hg-icon (HgIconComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-hg‐icon-(HgIconComponent))
 - [LoadingComponent](https://github.com/bcgov/healthgateway/wiki/Vuetify:-LoadingComponent)
+- [PageTitleComponent](https://github.com/bcgov/healthgateway/wiki/Vuetify:-PageTitleComponent)
