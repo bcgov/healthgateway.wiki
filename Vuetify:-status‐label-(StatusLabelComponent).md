@@ -8,7 +8,7 @@
   - Swap `variant="success"` prop for `value-class="text-success"`.
   - Swap `variant="danger"` prop for `value-class="text-error"`.
 
-## Example
+## Example Code
 
 ```vue
 <DisplayFieldComponent
@@ -30,5 +30,7 @@
     data-testid="emailStatusNotVerified"
 />
 ```
+
+## Example Output
 
 ![image](https://github.com/bcgov/healthgateway/assets/16570293/80779dfd-9536-4f4f-8b59-e36bf4b62e9a)
