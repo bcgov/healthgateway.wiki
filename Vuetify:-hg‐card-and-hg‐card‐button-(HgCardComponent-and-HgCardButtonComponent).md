@@ -4,6 +4,7 @@
   - The `dense` prop is no longer needed.
   - The `menu` slot has been replaced with a `menu-items` slot that expects `<v-list-item>` elements. See example below.
   - The `height` prop should be specified on any `<img>` elements supplied in the `icon` slot. To match regular-size icons, the height should be `30`. To match small-size icons, the height should be `25`. See example below.
+  - `<img>` and `<v-icon>` elements do not need much in the way of classes or additional props.
 - There's an alternate method to make all cards in a `<v-row>` expand to the same height, using the `d-flex` class on the `<v-col>` and the `flex-grow-1` class on the `<HgCardComponent>`. See example below.
 
 ## Example Code
