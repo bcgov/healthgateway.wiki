@@ -56,7 +56,6 @@
         >
             <template #icon>
                 <img
-                    class="health-gateway-logo align-self-center"
                     src="@/assets/images/gov/health-gateway-logo.svg"
                     alt="Health Gateway Logo"
                     :height="30"
