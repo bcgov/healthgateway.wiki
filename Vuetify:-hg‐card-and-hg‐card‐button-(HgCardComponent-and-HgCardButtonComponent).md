@@ -24,9 +24,8 @@
                 />
             </template>
             <div>
-                View and manage all your available health records,
-                including dispensed medications, health visits, COVID‑19
-                test results, immunizations and more.
+                Download and print your Federal Proof of Vaccination for
+                domestic and international travel.
             </div>
         </HgCardComponent>
     </v-col>
@@ -73,4 +72,4 @@
 
 ## Example Output
 
-![image](https://github.com/bcgov/healthgateway/assets/16570293/cc32406f-ba10-4874-8362-9cdfa9eaab00)
+![image](https://github.com/bcgov/healthgateway/assets/16570293/1793a7c8-449d-40c0-a9b2-753cf785224a)
