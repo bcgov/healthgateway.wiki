@@ -2,7 +2,7 @@
 
 - Swap `<hg-icon>` for `<v-icon>`.
 - For icons within buttons, instead replace `<hg-icon>` with a `prepend-icon` or `append-icon` prop on the `<HgButtonComponent>`.
-- For buttons that contain only an icon, replace with `<HgIconButtonComponent>`.  See [hg-button (HgIconButtonComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-hg‐button-(HgIconButtonComponent)).
+- For buttons that contain only an icon, replace with `<HgIconButtonComponent>`.
 
 ## Notes
 
