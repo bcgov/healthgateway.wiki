@@ -10,5 +10,6 @@ This page contains resources to assist in the front-end migration from Bootstrap
 - [hg-dropdown (HgDropdownComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-hg‐dropdown-(HgDropdownComponent))
 - [hg-icon (HgIconComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-hg‐icon-(HgIconComponent))
 - [LoadingComponent](https://github.com/bcgov/healthgateway/wiki/Vuetify:-LoadingComponent)
+- [MultiSelectComponent](https://github.com/bcgov/healthgateway/wiki/Vuetify:-MultiSelectComponent)
 - [page‐title (PageTitleComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-page‐title-(PageTitleComponent))
 - [status‐label (StatusLabelComponent)](https://github.com/bcgov/healthgateway/wiki/Vuetify:-status‐label-(StatusLabelComponent))
