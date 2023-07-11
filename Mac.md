@@ -28,7 +28,7 @@ xcode-select --install
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-You will have to accept the install of XCode to continue - this will take sometime to complete.
+You will have to accept the install of XCode to continue - this will take sometime to complete.  Follow the instructions to add Brew to your path.
 
 Once complete, execute the following commands in the same terminal window:
 
@@ -66,7 +66,19 @@ dotnet tool install --global dotnet-ef
 ### Node
 
 ```bash
-brew install node
+brew install nvm
+```
+
+Add the following to your shell profile e.g. ~/.profile or ~/.zshrc:
+```bash
+export NVM_DIR="$HOME/.nvm"
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
+[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
+```
+
+Install node
+```bash
+nvm install --lts
 ```
 
 ### Docker
