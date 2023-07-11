@@ -117,8 +117,8 @@ brew install --cask pgadmin4
 
 ```bash
 brew tap homebrew/cask-fonts
-brew cask install font-cascadia-code
-brew cask install font-cascadia-code-pl
+brew install --cask font-cascadia-code
+brew install --cask font-cascadia-code-pl
 ```
 
 Configure VS Code to use the Cascadia Code font and ligatures by
