@@ -53,3 +53,5 @@
 11\. [Pinia Migration Guide](https://github.com/bcgov/healthgateway/wiki/Pinia-Migration-Guide)
 
 12\. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
+
+* [Adding datasets](https://github.com/bcgov/healthgateway/wiki/Adding-new-datasets)
