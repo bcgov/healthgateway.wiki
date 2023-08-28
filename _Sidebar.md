@@ -51,3 +51,5 @@
 10\. [Vuetify Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vuetify-Migration-Guide)
 
 11\. [Pinia Migration Guide](https://github.com/bcgov/healthgateway/wiki/Pinia-Migration-Guide)
+
+12\. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
