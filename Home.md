@@ -14,7 +14,6 @@
     * [Static Analysis](sonarcloud)
 
 1. Workstation Setup
-
     * [Windows](Windows)
     * [Mac](Mac)
     * [Linux](Linux)
@@ -28,7 +27,6 @@
      * [VS Code](vscode)
 
 1. Applications Overview and Configuration
-
     * [Patient](patient)
     * [JobScheduler](jobscheduler)
     * [WebClient](webclient)
@@ -47,4 +45,6 @@
 1. [Vuetify Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vuetify-Migration-Guide)
 
 1. [Pinia Migration Guide](https://github.com/bcgov/healthgateway/wiki/Pinia-Migration-Guide)
-    *[Adding datasets](Adding-new-datasets)
+
+1. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
+    * [Adding datasets](Adding-New-Datasets)
