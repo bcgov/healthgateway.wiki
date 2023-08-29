@@ -1,21 +1,25 @@
 # 1. At a glance
 No all items on the list are required if some of the infrastructure already exists such as patientData related datasets, however all should be checked.
 
-1. Add the new API models
+1. Add the new API models and services
+    * `src/models/{yourApiModel}.ts`
+    * `src/services/interfaces.ts`
+    * `src/services/rest{Dataset}Service.ts`
+    * Add any new services to the IOC container within `src/ioc`
+        * Include an `identifer.ts` and initialise the service in `initialization.ts`
 1. Add new type values
-    * `EntryType`
+    * `EntryType` in `entryTypes.ts`
         * This require the full details model to be added.
-    * `commentEntryType` - if comments are available for this entry type.
-    * `dataSource` - if the dataset can be blocked
-    * `errorType` - for reporting errors
-1. Add new rest service.
-    * Add service IOC container.
-1. Add new Pinia store.
-1. Add `TimelineEntry` inherited class.
+    * `commentEntryType.ts` - if comments are available for this entry type.
+    * `dataSource.ts` - if the dataset can be blocked
+    * `errorType.ts` - for reporting errors
+1. Add new Pinia store or extend functions and refs to an existing store.
+1. Add the `TimelineEntry` inherited class.
 1. Add Timeline component which consumes the newly created timeline entry.
-    * Register component in `plugins/components.ts`
+    * Register the component in `plugins/components.ts`
 1. Extend Timeline Component to retrieve data.
 1. Add Filter record count code in `getFilterCount` method.
+1. Add the `EntryType` or tile definition to the `LandingView.vue` component if required.
 
 
 # 2. Breakdown
