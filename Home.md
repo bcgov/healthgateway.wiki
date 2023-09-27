@@ -4,6 +4,8 @@
 
 1. [Architecture](Architecture)
    * [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)
+
+1. [Help Snippets](snippets)
   
 1. Developer Standards
     * [Defect Management](defectmgmt)
