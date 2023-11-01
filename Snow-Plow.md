@@ -96,6 +96,14 @@ Examples:
       <td>Delegate</td>
     </tr>
     <tr>
+      <td>Load</td>
+      <td>Data</td>
+      <td>BcCancerScreening</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
       <td>Download</td>
       <td>COVID</td>
       <td>n/a</td>
