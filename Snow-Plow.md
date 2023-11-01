@@ -52,6 +52,7 @@ Examples:
       <th>Type</th>
       <th>Format</th>
       <th>Actor</th>
+      <th>Rating</th>
     </tr>
   </thead>
   <tbody>
@@ -62,6 +63,7 @@ Examples:
       <td>Result</td>
       <td>pdf</td>
       <td>User</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -70,6 +72,7 @@ Examples:
       <td>Result</td>
       <td>pdf</td>
       <td>Dependent</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -78,6 +81,7 @@ Examples:
       <td>Result</td>
       <td>pdf</td>
       <td>Owner</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -86,6 +90,7 @@ Examples:
       <td>Result</td>
       <td>pdf</td>
       <td>Guardian</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -94,6 +99,7 @@ Examples:
       <td>Result</td>
       <td>pdf</td>
       <td>Delegate</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -101,6 +107,7 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>pdf</td>
+      <td>n/a</td>
       <td>n/a</td>
     </tr>
     <tr>
@@ -110,11 +117,13 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Submit</td>
       <td>App Rating</td>
       <td>BcCancerScreening</td>
+      <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
