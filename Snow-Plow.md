@@ -105,6 +105,7 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>skip | 1 | 2 | 3 | 4 | 5</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Visit</td>
@@ -114,7 +115,7 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
-      <td>n/a</td>
+      <td>Timeline | BC Vaccine Card | Organ Donor Registration | Imms Recommendation</td>
     </tr>
   </tbody>
 </table>
