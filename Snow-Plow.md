@@ -15,12 +15,12 @@
       <td>Dataset | Type | Format</td>
     </tr>
     <tr>
-      <td>Load/Data</td>
-      <td>Dataset</td>
-    </tr>
-    <tr>
       <td>Download/COVID</td>
       <td>Type | Format</td>
+    </tr>
+    <tr>
+      <td>Load/Data</td>
+      <td>Dataset</td>
     </tr>
     <tr>
       <td>Request/COVID</td>
@@ -96,19 +96,19 @@ Examples:
       <td>Delegate</td>
     </tr>
     <tr>
-      <td>Load</td>
-      <td>Data</td>
-      <td>BcCancerScreening</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
       <td>Download</td>
       <td>COVID</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>pdf</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Load</td>
+      <td>Data</td>
+      <td>BcCancerScreening</td>
+      <td>n/a</td>
+      <td>n/a</td>
       <td>n/a</td>
     </tr>
   </tbody>
