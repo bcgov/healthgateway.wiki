@@ -122,11 +122,11 @@ Examples:
     <tr>
       <td>Submit</td>
       <td>App Rating</td>
-      <td>BcCancerScreening</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
+      <td>skip | 1 | 2 | 3 | 4 | 5</td>
     </tr>
   </tbody>
 </table>
