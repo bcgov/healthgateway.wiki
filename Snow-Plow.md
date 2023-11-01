@@ -62,7 +62,7 @@ Examples:
       <td>Document</td>
       <td>BcCancerScreening</td>
       <td>Result</td>
-      <td>image |pdf</td>
+      <td>Image | PDF</td>
       <td>User | Dependent</td>
       <td>n/a</td>
       <td>n/a</td>
@@ -72,7 +72,7 @@ Examples:
       <td>Export</td>
       <td>BcCancerScreening</td>
       <td>Recall | Result</td>
-      <td>image | pdf</td>
+      <td>Image | PDF</td>
       <td>Owner | Guardian | Delegate</td>
       <td>n/a</td>
       <td>n/a</td>
