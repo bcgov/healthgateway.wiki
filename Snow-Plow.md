@@ -38,6 +38,10 @@
       <td>Visit/Internal Link</td>
       <td>Location | Actor</td>
     </tr>
+    <tr>
+      <td>Admin/COVID</td>
+      <td>Request</td>
+    </tr>
   </tbody>
 </table>
 
