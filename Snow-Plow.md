@@ -50,6 +50,32 @@ Examples:
 <table>
   <thead>
     <tr>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Type</th>
+      <th>Format</th>
+      <th>Actor</th>
+      <th>Rating</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Download</td>
+      <td>Document</td>
+      <td>BcCancerScreening</td>
+      <td>Result</td>
+      <td>Image | PDF</td>
+      <td>User | Dependent</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <th>Action/Text</th>
       <th>Text</th>
       <th>Dataset</th>
@@ -163,7 +189,6 @@ Examples:
     </tr>
   </tbody>
 </table>
-
 <table>
   <thead>
     <tr>
