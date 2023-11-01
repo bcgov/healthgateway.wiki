@@ -77,6 +77,7 @@ Examples:
       <td>BcCancerScreening</td>
       <td>Result</td>
       <td>pdf</td>
+      <td>Owner</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -84,6 +85,15 @@ Examples:
       <td>BcCancerScreening</td>
       <td>Result</td>
       <td>pdf</td>
+      <td>Guardian</td>
+    </tr>
+    <tr>
+      <td>Download</td>
+      <td>Export</td>
+      <td>BcCancerScreening</td>
+      <td>Result</td>
+      <td>pdf</td>
+      <td>Delegate</td>
     </tr>
   </tbody>
 </table>
