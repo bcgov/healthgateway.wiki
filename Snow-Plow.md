@@ -76,15 +76,6 @@ Examples:
     </tr>
     <tr>
       <td>Download</td>
-      <td>Export</td>
-      <td>BcCancerScreening</td>
-      <td>Recall | Result</td>
-      <td>pdf</td>
-      <td>Delegate</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>Download</td>
       <td>COVID</td>
       <td>n/a</td>
       <td>n/a</td>
