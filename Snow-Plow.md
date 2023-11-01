@@ -89,7 +89,7 @@ Examples:
       <td>BcCancerScreening</td>
       <td>Result</td>
       <td>pdf</td>
-      <td>Guardian</td>
+      <td>Guardian | Delegate</td>
       <td>n/a</td>
     </tr>
     <tr>
