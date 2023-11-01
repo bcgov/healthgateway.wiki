@@ -167,7 +167,7 @@ Examples:
 <table>
   <thead>
     <tr>
-      <th>Action/Text</th>
+      <th>Action</th>
       <th>Text</th>
       <th>Request</th>
     </tr>
