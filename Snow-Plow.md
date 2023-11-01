@@ -111,6 +111,14 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
     </tr>
+    <tr>
+      <td>Submit</td>
+      <td>App Rating</td>
+      <td>BcCancerScreening</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
   </tbody>
 </table>
 
