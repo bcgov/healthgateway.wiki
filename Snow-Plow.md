@@ -164,3 +164,20 @@ Examples:
   </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Request</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Admin</td>
+      <td>COVID</td>
+      <td>Mail | Print</td>
+    </tr>
+  </tbody>
+</table>
+
