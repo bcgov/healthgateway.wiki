@@ -35,7 +35,7 @@
       <td>Location</td>
     </tr>
     <tr>
-      <td>Visit/Internal Link/td>
+      <td>Visit/Internal Link</td>
       <td>Location | Actor</td>
     </tr>
   </tbody>
@@ -146,6 +146,16 @@ Examples:
       <td>User</td>
       <td>n/a</td>
       <td>Primary Care</td>
+    </tr>
+    <tr>
+      <td>Load</td>
+      <td>Data/td>
+      <td>Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>User</td>
+      <td>n/a</td>
+      <td>n/a</td>
     </tr>
   </tbody>
 </table>
