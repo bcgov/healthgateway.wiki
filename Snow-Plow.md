@@ -95,6 +95,14 @@ Examples:
       <td>pdf</td>
       <td>Delegate</td>
     </tr>
+    <tr>
+      <td>Download</td>
+      <td>COVID</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>pdf</td>
+      <td>n/a</td>
+    </tr>
   </tbody>
 </table>
 
