@@ -115,7 +115,37 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
-      <td>Timeline | BC Vaccine Card | Organ Donor Registration | Imms Recommendation</td>
+      <td>Timeline | BC Vaccine Card | Imms Recommendation</td>
+    </tr>
+    <tr>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>User</td>
+      <td>n/a</td>
+      <td>Organ Donor Registration</td>
+    </tr>
+    <tr>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>User</td>
+      <td>n/a</td>
+      <td>Quick Link [ Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening ]</td>
+    </tr>
+    <tr>
+      <td>Visit</td>
+      <td>External Link</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>User</td>
+      <td>n/a</td>
+      <td>Primary Care</td>
     </tr>
   </tbody>
 </table>
