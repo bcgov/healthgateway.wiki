@@ -98,7 +98,22 @@ Examples:
       <td>n/a</td>
     </tr>
 </table>
-
+<table>
+  <thead>
+    <tr>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Format</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Download</td>
+      <td>COVID</td>
+      <td>Pdf</td>
+    </tr>
+  </tbody>
+</table>
 
 <table>
   <thead>
