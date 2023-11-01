@@ -147,6 +147,16 @@ Examples:
       <td>n/a</td>
       <td>Primary Care</td>
     </tr>
+    <tr>
+      <td>Admin</td>
+      <td>COVID</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
   </tbody>
 </table>
 
