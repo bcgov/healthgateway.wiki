@@ -73,17 +73,15 @@ Examples:
       <th>Dataset</th>
       <th>Type</th>
       <th>Format</th>
-      <th>Actor</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Download</td>
-      <td>Document</td>
+      <td>Export</td>
       <td>BcCancerScreening</td>
       <td>Result</td>
       <td>pdf</td>
-      <td>User</td>
     </tr>
   </tbody>
 </table>
