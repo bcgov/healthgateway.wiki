@@ -63,19 +63,6 @@ Examples:
       <td>pdf</td>
       <td>User</td>
     </tr>
-  </tbody>
-</table>
-<table>
-  <thead>
-    <tr>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Type</th>
-      <th>Format</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td>Download</td>
       <td>Export</td>
@@ -85,3 +72,4 @@ Examples:
     </tr>
   </tbody>
 </table>
+
