@@ -61,42 +61,24 @@ Examples:
       <td>Document</td>
       <td>BcCancerScreening</td>
       <td>Result</td>
-      <td>pdf</td>
-      <td>User</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>Download</td>
-      <td>Document</td>
-      <td>BcCancerScreening</td>
-      <td>Result</td>
-      <td>pdf</td>
-      <td>Dependent</td>
+      <td>image |pdf</td>
+      <td>User | Dependent</td>
       <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
       <td>Export</td>
       <td>BcCancerScreening</td>
-      <td>Result</td>
-      <td>pdf</td>
-      <td>Owner</td>
+      <td>Recall | Result</td>
+      <td>image | pdf</td>
+      <td>Owner | Guardian | Delegate</td>
       <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
       <td>Export</td>
       <td>BcCancerScreening</td>
-      <td>Result</td>
-      <td>pdf</td>
-      <td>Guardian | Delegate</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>Download</td>
-      <td>Export</td>
-      <td>BcCancerScreening</td>
-      <td>Result</td>
+      <td>Recall | Result</td>
       <td>pdf</td>
       <td>Delegate</td>
       <td>n/a</td>
