@@ -56,8 +56,6 @@ Examples:
       <th>Type</th>
       <th>Format</th>
       <th>Actor</th>
-      <th>Rating</th>
-      <th>Location</th>
     </tr>
   </thead>
   <tbody>
@@ -68,8 +66,6 @@ Examples:
       <td>Result</td>
       <td>Image | PDF</td>
       <td>User | Dependent</td>
-      <td>n/a</td>
-      <td>n/a</td>
     </tr>
 </table>
 
@@ -82,8 +78,6 @@ Examples:
       <th>Type</th>
       <th>Format</th>
       <th>Actor</th>
-      <th>Rating</th>
-      <th>Location</th>
     </tr>
   </thead>
   <tbody>
@@ -94,8 +88,6 @@ Examples:
       <td>Recall | Result</td>
       <td>Image | PDF</td>
       <td>Owner | Guardian | Delegate</td>
-      <td>n/a</td>
-      <td>n/a</td>
     </tr>
 </table>
 <table>
