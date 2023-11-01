@@ -53,6 +53,7 @@ Examples:
       <th>Format</th>
       <th>Actor</th>
       <th>Rating</th>
+      <th>Location</th>
     </tr>
   </thead>
   <tbody>
@@ -64,6 +65,7 @@ Examples:
       <td>image |pdf</td>
       <td>User | Dependent</td>
       <td>n/a</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Download</td>
@@ -72,6 +74,7 @@ Examples:
       <td>Recall | Result</td>
       <td>image | pdf</td>
       <td>Owner | Guardian | Delegate</td>
+      <td>n/a</td>
       <td>n/a</td>
     </tr>
     <tr>
@@ -82,11 +85,13 @@ Examples:
       <td>pdf</td>
       <td>n/a</td>
       <td>n/a</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>Load</td>
       <td>Data</td>
       <td>BcCancerScreening</td>
+      <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
@@ -100,6 +105,16 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>skip | 1 | 2 | 3 | 4 | 5</td>
+    </tr>
+    <tr>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
     </tr>
   </tbody>
 </table>
