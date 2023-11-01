@@ -65,6 +65,21 @@ Examples:
     </tr>
     <tr>
       <td>Download</td>
+      <td>Document</td>
+      <td>BcCancerScreening</td>
+      <td>Result</td>
+      <td>pdf</td>
+      <td>Dependent</td>
+    </tr>
+    <tr>
+      <td>Download</td>
+      <td>Export</td>
+      <td>BcCancerScreening</td>
+      <td>Result</td>
+      <td>pdf</td>
+    </tr>
+    <tr>
+      <td>Download</td>
       <td>Export</td>
       <td>BcCancerScreening</td>
       <td>Result</td>
