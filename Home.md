@@ -38,6 +38,7 @@
     * [Immunization](immunization)
     * [Laboratory](laboratory)
     * [Encounter](encounter)
+    * [SnowPlow](Snow-Plow)
 
 1. Known Issues
     * [Firefox](Firefox-Issues)
