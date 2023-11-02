@@ -31,6 +31,10 @@
       <td>Rating</td>
     </tr>
     <tr>
+      <td>View/COVID</td>
+      <td>Page</td>
+    </tr>
+    <tr>
       <td>Visit/External Link</td>
       <td>Location</td>
     </tr>
