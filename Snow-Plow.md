@@ -61,7 +61,7 @@
 
 **4. [Home View](Home-View)**
 
-**5. [Organ Donor Details Card](OrganDonor-Details-Card)**
+**5. [Organ Donor Details Card](OrganDonor--Details-Card)**
 
 <table>
   <thead>
