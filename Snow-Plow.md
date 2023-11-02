@@ -102,7 +102,7 @@ Examples:
     <tr>
       <td>Download</td>
       <td>COVID</td>
-      <td>Pdf</td>
+      <td>PDF</td>
     </tr>
   </tbody>
 </table>
