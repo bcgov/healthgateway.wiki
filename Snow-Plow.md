@@ -496,7 +496,7 @@
     <tr>
       <td>New</td>
       <td>click</td>
-      <td>home_<quick link dataset></td>
+      <td>home_&lt;quick link dataset&gt;</td>
       <td>n/a</td>
       <td>n/a</td>
     </tr>
@@ -505,7 +505,7 @@
       <td>Visit</td>
       <td>Internal Link</td>
       <td>User</td>
-      <td>Quick link [<quick link dataset>]</td>
+      <td>Quick link [&lt;quick link dataset&gt;]</td>
     </tr>
   </tbody>
 </table>
