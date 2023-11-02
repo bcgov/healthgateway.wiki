@@ -89,33 +89,7 @@
 
 **18. [HospitalVisit Store](Hospital-Visit-Store)**
 
-
-**18. Immunization Store**
-
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>Immunization</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>Immunization</td>
-    </tr>
-  </tbody>
-</table>
+**19. [Immunization Store](Immunization-Store)**
 
 **19. LabResult Store**
 
