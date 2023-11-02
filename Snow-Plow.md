@@ -494,7 +494,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>New</td>
+      <td>Current</td>
       <td>click</td>
       <td>home_&lt;quick link dataset&gt;</td>
       <td>n/a</td>
@@ -704,6 +704,96 @@
       <td>User</td>
     </tr>
 </table>
+
+**10. Vaccine Card View**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>view_qr</td>
+      <td>vaxcard</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>User</td>
+      <td>Vaccine Card Public</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>save_qr</td>
+      <td>vaxcard</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof Public</td>
+      <td>Image</td>
+      <td>User</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_card</td>
+      <td>Public COVID Card PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof Public</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+
 
 
 
