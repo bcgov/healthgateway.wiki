@@ -987,184 +987,269 @@
   </tbody>
 </table>
 
-
-
-
-Do not delete
-<table>
-  <thead>
-    <tr>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Type</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Download</td>
-      <td>Document</td>
-      <td>BcCancerScreening</td>
-      <td>Result</td>
-      <td>Image | PDF</td>
-      <td>User | Dependent</td>
-    </tr>
-</table>
-<table>
-  <thead>
-    <tr>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Type</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Download</td>
-      <td>Export</td>
-      <td>BcCancerScreening</td>
-      <td>Recall | Result</td>
-      <td>Image | PDF</td>
-      <td>Owner | Guardian | Delegate</td>
-    </tr>
-</table>
-<table>
-  <thead>
-    <tr>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Format</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Download</td>
-      <td>COVID</td>
-      <td>PDF</td>
-    </tr>
-  </tbody>
-</table>
+**16. Health Visit Store**
 
 <table>
   <thead>
     <tr>
-      <th>Action</th>
+      <th></th>
+      <th>Action/Text</th>
       <th>Text</th>
       <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>HealthVisit</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
       <td>Load</td>
       <td>Data</td>
-      <td>Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening</td>
+      <td>HealthVisit</td>
     </tr>
   </tbody>
 </table>
+
+**17. HospitalVisit Store**
+
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Rating</th>
+      <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Submit</td>
-      <td>App Rating</td>
-      <td>skip | 1 | 2 | 3 | 4 | 5</td>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>HospitalVisit</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>HospitalVisit</td>
     </tr>
   </tbody>
 </table>
+
+**18. Immunization Store**
+
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Location</th>
+      <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Visit</td>
-      <td>Internal Link</td>
-      <td>Timeline | BC Vaccine Card | Imms Recommendation</td>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>Immunization</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>Immunization</td>
     </tr>
   </tbody>
 </table>
+
+**19. LabResult Store**
+
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Actor</th>
-      <th>Location</th>
+      <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Visit</td>
-      <td>Internal Link</td>
-      <td>User</td>
-      <td>Organ Donor Registration</td>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>LabResult</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>LabResult</td>
     </tr>
   </tbody>
 </table>
+
+**20. Medication Store**
+
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Actor</th>
-      <th>Location</th>
+      <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Visit</td>
-      <td>Internal Link</td>
-      <td>User</td>
-      <td>Quick Link [ Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening ]</td>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>Medication</td>
+      <td>n/a</td>
     </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>Medication</td>
+    </tr>
+  </tbody>
 </table>
+
+**21. Note Store**
+
 <table>
   <thead>
     <tr>
+      <th></th>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Actor</th>
-      <th>Location</th>
+      <th>Dataset</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Visit</td>
-      <td>External Link</td>
-      <td>User</td>
-      <td>Primary Care</td>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>Note</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>Note</td>
     </tr>
   </tbody>
 </table>
+
+**22. Patient Data Store**
+
 <table>
   <thead>
     <tr>
-      <th>Action</th>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Dataset</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>DiagnosticImaging | BcCancerScreening</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>DiagnosticImaging | BcCancerScreening</td>
+    </tr>
+  </tbody>
+</table>
+
+**23. Special Authority Request Store**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Dataset</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>SpecialAuthorityRequest</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Load</td>
+      <td>Data</td>
+      <td>SpecialAuthorityRequest</td>
+    </tr>
+  </tbody>
+</table>
+
+**24. Admin Covid Card**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
       <th>Text</th>
       <th>Request</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>Current</td>
+      <td>click_button</td>
+      <td>mail_proof</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
       <td>Admin</td>
       <td>COVID</td>
-      <td>Mail | Print</td>
+      <td>Mail</td>
     </tr>
   </tbody>
 </table>
-
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Request</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click_button</td>
+      <td>print_proof</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Admin</td>
+      <td>COVID</td>
+      <td>Print</td>
+    </tr>
+  </tbody>
+</table>
