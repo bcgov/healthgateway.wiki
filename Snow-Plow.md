@@ -53,7 +53,7 @@
   </tbody>
 </table>
 
-1. <b>Covid19 View</b>
+**1. <b>Covid19 View</b>**
 
 <table>
   <thead>
@@ -109,7 +109,7 @@
     </tr>
 </table>
 
-2. Legacy Dependent Card
+**2. Legacy Dependent Card**
 
 <table>
   <thead>
@@ -207,7 +207,7 @@
     </tr>
 </table>
 
-3. Dependent Dashboard Tab
+**3. Dependent Dashboard Tab**
 
 <table>
   <thead>
@@ -277,8 +277,8 @@
   <tbody>
     <tr>
       <td>Current</td>
-      <td>download_report</td>
-      <td>Dependent Clinical Doc</td>
+      <td>click_button</td>
+      <td>Dependent Proof</td>
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
@@ -290,6 +290,67 @@
       <td>COVID Proof</td>
       <td>PDF</td>
       <td>Dependent</td>
+    </tr>
+</table>
+
+**3. Home View**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_federal_proof</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click_button</td>
+      <td>FederalPVC</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>User</td>
     </tr>
 </table>
 
