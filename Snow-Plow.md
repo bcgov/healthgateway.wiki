@@ -45,7 +45,7 @@
   </tbody>
 </table>
 
-<b>Covid19View</b>
+* <b>Covid19View</b>
 
 <table>
   <thead>
