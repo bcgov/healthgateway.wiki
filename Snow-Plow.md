@@ -186,9 +186,6 @@ Examples:
     <tr>
       <td>Visit</td>
       <td>Internal Link</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
       <td>User</td>
       <td>Quick Link [ Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening ]</td>
     </tr>
