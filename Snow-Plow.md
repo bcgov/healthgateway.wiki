@@ -101,53 +101,6 @@
 
 **23. [Special Authority Request Store](Special-Authority-Request-Store)**
 
-**24. Admin Covid Card**
+**24. [Admin Covid Card](Admin-Covid-Card)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Request</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>click_button</td>
-      <td>mail_proof</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Admin</td>
-      <td>COVID</td>
-      <td>Mail</td>
-    </tr>
-  </tbody>
-</table>
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Request</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>click_button</td>
-      <td>print_proof</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Admin</td>
-      <td>COVID</td>
-      <td>Print</td>
-    </tr>
-  </tbody>
-</table>
+
