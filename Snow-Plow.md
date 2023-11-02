@@ -71,37 +71,7 @@
 
 **9. [Diagnostic Imaging Timeline](Diagnostic-Imaging-Timeline)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>download_Document</td>
-      <td>Diagnostic Imaging PDF</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Download</td>
-      <td>Document</td>
-      <td>Imaging Document</td>
-      <td>PDF</td>
-      <td>User</td>
-    </tr>
-</table>
-
-**9. Lab Result Timeline**
+**10. [Lab Result Timeline](Lab-Result-Timeline)**
 
 <table>
   <thead>
