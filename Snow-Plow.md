@@ -95,36 +95,9 @@
 
 **21. [Medication Store](Medication-Store)**
 
+**22. [Note Store](Note-Store)**
 
-
-**21. Note Store**
-
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>Note</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>Note</td>
-    </tr>
-  </tbody>
-</table>
-
-**22. Patient Data Store**
+**23. Patient Data Store**
 
 <table>
   <thead>
