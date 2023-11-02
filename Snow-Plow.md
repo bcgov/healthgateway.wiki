@@ -53,7 +53,7 @@
   </tbody>
 </table>
 
-**1. <b>Covid19 View</b>**
+**1. [Covid19 View](Covid19-View)**
 
 <table>
   <thead>
