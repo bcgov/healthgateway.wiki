@@ -85,84 +85,10 @@
 
 **16. [Clinical Document Store](Clinical-Document-Store)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>ClinicalDocument</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>ClinicalDocument</td>
-    </tr>
-  </tbody>
-</table>
+**17. [Health Visit Store](Health-Visit-Store)**
 
-**16. Health Visit Store**
+**18. [HospitalVisit Store](Hospital-Visit-Store)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>HealthVisit</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>HealthVisit</td>
-    </tr>
-  </tbody>
-</table>
-
-**17. HospitalVisit Store**
-
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>HospitalVisit</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>HospitalVisit</td>
-    </tr>
-  </tbody>
-</table>
 
 **18. Immunization Store**
 
