@@ -45,7 +45,7 @@
   </tbody>
 </table>
 
-Examples:
+<b>Covid19View</b>
 
 <table>
   <thead>
