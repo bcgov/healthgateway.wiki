@@ -148,7 +148,7 @@
       <td>Dependent</td>
     </tr>
 </table>
-Click Button and Download Card are duplicates. See [AB#14384](https://dev.azure.com/qslvic/Health%20Gateway/_workitems/edit/14384)
+Click Button and Download Card are duplicates. See AB#14384.
 
 ***
 
