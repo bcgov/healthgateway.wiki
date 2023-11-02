@@ -93,33 +93,9 @@
 
 **20. [Lab Result Store](Lab-Result-Store)**
 
+**21. [Medication Store](Medication-Store)**
 
-**20. Medication Store**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>Medication</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>Medication</td>
-    </tr>
-  </tbody>
-</table>
 
 **21. Note Store**
 
