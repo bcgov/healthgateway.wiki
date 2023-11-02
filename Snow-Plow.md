@@ -99,32 +99,7 @@
 
 **23. [Patient Data Store](Patient-Data-Store)**
 
-**23. Special Authority Request Store**
-
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Dataset</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>load_data</td>
-      <td>SpecialAuthorityRequest</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Load</td>
-      <td>Data</td>
-      <td>SpecialAuthorityRequest</td>
-    </tr>
-  </tbody>
-</table>
+**23. [Special Authority Request Store](Special-Authority-Request-Store)**
 
 **24. Admin Covid Card**
 
