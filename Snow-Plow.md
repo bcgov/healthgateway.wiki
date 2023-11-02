@@ -577,6 +577,135 @@
     </tr>
 </table>
 
+**6. Clinical Document Timeline**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>Clinical Document PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Clinical</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+**7. Covid 19 Test Result Timeline**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>COVID Test PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Test</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+**8. Diagnostic Imaging Timeline**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>Diagnostic Imaging PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Imaging Document</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+**9. Lab Result Timeline**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>Laboratory Document PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Lab</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+
 
 Do not delete
 <table>
