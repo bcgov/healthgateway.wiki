@@ -38,7 +38,6 @@
     * [Immunization](immunization)
     * [Laboratory](laboratory)
     * [Encounter](encounter)
-    * [Snow Plow](snow-plow)
 
 1. Known Issues
     * [Firefox](Firefox-Issues)
@@ -51,3 +50,5 @@
 
 1. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
     * [Adding datasets](Adding-New-Datasets)
+
+1. [Snow Plow Migration](snow-plow-migration)
