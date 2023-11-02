@@ -148,10 +148,6 @@
       <td>Dependent</td>
     </tr>
 </table>
-Click Button and Download Card are duplicates. See AB#14384.
-
-***
-
 <table>
   <thead>
     <tr>
@@ -211,6 +207,91 @@ Click Button and Download Card are duplicates. See AB#14384.
     </tr>
 </table>
 
+3. Dependent Dashboard Tab
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>dependent_all_records</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>Timeline</td>
+      <td>Dependent</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>dependent_recommendations</td>
+      <td>n/a/td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>Imms Recommendation</td>
+      <td>Dependent</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_report</td>
+      <td>Dependent Clinical Doc</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>Dependent</td>
+    </tr>
+</table>
 
 Do not delete
 <table>
