@@ -79,96 +79,11 @@
 
 **13. [Immunization Document](Immunization-Document)**
 
-**14. [Recommendation Dialog]()**
+**14. [Recommendation Dialog](Recommendation-Dialog)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>download_report</td>
-      <td>Immunization (PDF) | Dependent_Immunization (PDF)</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Download</td>
-      <td>Document</td>
-      <td>Immunization</td>
-      <td>PDF</td>
-      <td>User | Dependent</td>
-    </tr>
-</table>
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action/Text</th>
-      <th>Text</th>
-      <th>Actor</th>
-      <th>Location</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>click</td>
-      <td>bookvaccine</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Visit</td>
-      <td>External Link</td>
-      <td>Book a Vaccine</td>
-    </tr>
-  </tbody>
-</table>
+**15. [Export Reports](Export-Reports)**
 
-**14. Export Reports**
-
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>download_report</td>
-      <td>&lt;dataset&gt; (CSV | PDF | XLSX) | Dependent_&lt;dataset&gt; (CSV | PDF | XLSX)</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Download</td>
-      <td>Document</td>
-      <td>&lt;dataset&gt;</td>
-      <td>CSV | PDF | XLSX</td>
-      <td>User | Dependent</td>
-    </tr>
-</table>
-
-**15. Clinical Document Store**
+**16. Clinical Document Store**
 
 <table>
   <thead>
