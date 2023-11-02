@@ -155,72 +155,34 @@ Examples:
     </tr>
   </tbody>
 </table>
-
-
 <table>
   <thead>
     <tr>
       <th>Action/Text</th>
       <th>Text</th>
-      <th>Dataset</th>
-      <th>Type</th>
-      <th>Format</th>
       <th>Actor</th>
-      <th>Rating</th>
       <th>Location</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Download</td>
-      <td>COVID</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>pdf</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>Load</td>
-      <td>Data</td>
-      <td>Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>Submit</td>
-      <td>App Rating</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>skip | 1 | 2 | 3 | 4 | 5</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
       <td>Visit</td>
       <td>Internal Link</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>Timeline | BC Vaccine Card | Imms Recommendation</td>
-    </tr>
-    <tr>
-      <td>Visit</td>
-      <td>Internal Link</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
       <td>User</td>
-      <td>n/a</td>
       <td>Organ Donor Registration</td>
     </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>Visit</td>
       <td>Internal Link</td>
@@ -228,23 +190,27 @@ Examples:
       <td>n/a</td>
       <td>n/a</td>
       <td>User</td>
-      <td>n/a</td>
       <td>Quick Link [ Immunizations | Lab Results | COVID-19 Tests | Health Visits | Special Authority | Clinical Documents | Hospital Visits | Imaging Reports | BC Cancer Screening ]</td>
     </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>Visit</td>
       <td>External Link</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
       <td>User</td>
-      <td>n/a</td>
       <td>Primary Care</td>
     </tr>
   </tbody>
 </table>
-
-
 <table>
   <thead>
     <tr>
