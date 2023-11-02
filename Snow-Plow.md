@@ -148,7 +148,8 @@
       <td>Dependent</td>
     </tr>
 </table>
-**Click Button and Download Card are duplicates. Click is called when button is clicked and download is called when file is downloaded - see [AB#14384](https://dev.azure.com/qslvic/Health%20Gateway/_workitems/edit/14384)**
+Click Button and Download Card are duplicates. Click is called when button is clicked and download is called when file is downloaded - see AB#14384
+<br> 
 <table>
   <thead>
     <tr>
