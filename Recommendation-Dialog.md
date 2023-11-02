@@ -1,0 +1,54 @@
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_report</td>
+      <td>Immunization (PDF) | Dependent_Immunization (PDF)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Immunization</td>
+      <td>PDF</td>
+      <td>User | Dependent</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>bookvaccine</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>External Link</td>
+      <td>Book a Vaccine</td>
+    </tr>
+  </tbody>
+</table>
