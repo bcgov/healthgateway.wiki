@@ -125,6 +125,14 @@
   <tbody>
     <tr>
       <td>Current</td>
+      <td>Click Button</td>
+      <td>Dependent Proof</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Current</td>
       <td>Download Card</td>
       <td>Dependent Proof</td>
       <td>n/a</td>
@@ -140,6 +148,7 @@
       <td>Dependent</td>
     </tr>
 </table>
+**Click Button and Download Card are duplicates. Click is called when button is clicked and download is called when file is downloaded - see [AB#14384](https://dev.azure.com/qslvic/Health%20Gateway/_workitems/edit/14384)**
 <table>
   <thead>
     <tr>
@@ -169,7 +178,35 @@
       <td>Dependent</td>
     </tr>
 </table>
-
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_report</td>
+      <td>Dependent Clinical Doc</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Clinical</td>
+      <td>PDF</td>
+      <td>Dependent</td>
+    </tr>
+</table>
 
 
 Do not delete
