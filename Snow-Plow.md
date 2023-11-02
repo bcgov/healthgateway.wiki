@@ -91,7 +91,7 @@
 
 **19. [Immunization Store](Immunization-Store)**
 
-**20. [LabResult Store](Lab-Result-Store)**
+**20. [Lab Result Store](LabResult-Store)**
 
 
 **20. Medication Store**
