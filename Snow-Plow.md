@@ -63,37 +63,7 @@
 
 **5. [Organ Donor Details Card](OrganDonor--Details-Card)**
 
-<table>
-  <thead>
-    <tr>
-      <th></th>
-      <th>Action</th>
-      <th>Text</th>
-      <th>Dataset</th>
-      <th>Format</th>
-      <th>Actor</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Current</td>
-      <td>download_Document</td>
-      <td>Organ Donor</td>
-      <td>n/a</td>
-      <td>n/a</td>
-      <td>n/a</td>
-    </tr>
-    <tr>
-      <td>New</td>
-      <td>Download</td>
-      <td>Document</td>
-      <td>Organ Donor</td>
-      <td>PDF</td>
-      <td>User</td>
-    </tr>
-</table>
-
-**5. BC Cancer Screening Timeline**
+**6. [BC Cancer Screening Timeline](BC-Cancer-Screening-Timeline)**
 
 <table>
   <thead>
