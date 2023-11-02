@@ -251,7 +251,7 @@
       <td>Current</td>
       <td>click</td>
       <td>dependent_recommendations</td>
-      <td>n/a/td>
+      <td>n/a</td>
       <td>n/a</td>
     </tr>
     <tr>
@@ -367,7 +367,7 @@
       <td>Current</td>
       <td>click</td>
       <td>home_all_records</td>
-      <td>n/a/td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>New</td>
@@ -510,6 +510,74 @@
   </tbody>
 </table>
 
+**4. Organ Donor Details Card**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>Organ Donor</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Organ Donor</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+**5. BC Cancer Screening Timeline**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Type</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_Document</td>
+      <td>BC Cancer Screening PDF | BC Cancer Result PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>BC Cancer</td>
+      <td>Recall | Result</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+
+
 Do not delete
 <table>
   <thead>
@@ -532,7 +600,6 @@ Do not delete
       <td>User | Dependent</td>
     </tr>
 </table>
-
 <table>
   <thead>
     <tr>
