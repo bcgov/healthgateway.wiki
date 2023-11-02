@@ -793,7 +793,32 @@
     </tr>
 </table>
 
+**11. Rating**
 
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Rating</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>submit_app_rating</td>
+      <td>App Rating</td>
+      <td>skip | 1 | 2 | 3 | 4 | 5</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Submit</td>
+      <td>App Rating</td>
+      <td>skip | 1 | 2 | 3 | 4 | 5</td>
+    </tr>
+  </tbody>
+</table>
 
 
 
