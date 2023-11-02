@@ -808,8 +808,8 @@
     <tr>
       <td>Current</td>
       <td>submit_app_rating</td>
-      <td>App Rating</td>
-      <td>skip | 1 | 2 | 3 | 4 | 5</td>
+      <td>app_rating_skip | app_rating_&lt;1 | 2 | 3 | 4 | 5&gt;</td>
+      <td>n/a</td>
     </tr>
     <tr>
       <td>New</td>
@@ -819,6 +819,59 @@
     </tr>
   </tbody>
 </table>
+
+**12. Immunization Document**
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>public_health_page</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>External Link</td>
+      <td>Public Health Immunization Schedule</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>load_data</td>
+      <td>bc_gov_imms</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>External Link</td>
+      <td>BC Gov Immunization</td>
+    </tr>
+  </tbody>
+</table>
+
+
 
 
 
