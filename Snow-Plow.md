@@ -62,6 +62,12 @@
   </thead>
   <tbody>
     <tr>
+      <td>Current</td>
+      <td>view</td>
+      <td>covid_card</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
       <td>New</td>
       <td>View</td>
       <td>COVID</td>
