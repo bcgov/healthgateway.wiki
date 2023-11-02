@@ -83,7 +83,7 @@
 
 **15. [Export Reports](Export-Reports)**
 
-**16. Clinical Document Store**
+**16. [Clinical Document Store](Clinical-Document-Store)**
 
 <table>
   <thead>
