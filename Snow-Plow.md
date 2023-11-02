@@ -49,7 +49,26 @@
   </tbody>
 </table>
 
-* <b>Covid19View</b>
+1. <b>Covid19View</b>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Page</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>New</td>
+      <td>View</td>
+      <td>COVID</td>
+      <td>COVID Card</td>
+    </tr>
+  </tbody>
+</table>
 
 <table>
   <thead>
