@@ -11,6 +11,10 @@
       <td colspan="4">Dataset | Type | Format | Actor</td>
     </tr>
     <tr>
+      <td>Download/Document</td>
+      <td>Dataset | Format | Actor</td>
+    </tr>
+    <tr>
       <td>Download/Export</td>
       <td>Dataset | Type | Format</td>
     </tr>
@@ -82,7 +86,6 @@
       <th>Action</th>
       <th>Text</th>
       <th>Dataset</th>
-      <th>Type</th>
       <th>Format</th>
       <th>Actor</th>
     </tr>
@@ -95,14 +98,12 @@
       <td>n/a</td>
       <td>n/a</td>
       <td>n/a</td>
-      <td>n/a</td>
     </tr>
     <tr>
       <td>New</td>
       <td>Download</td>
       <td>Document</td>
       <td>COVID Proof</td>
-      <td>n/a</td>
       <td>Image</td>
       <td>User</td>
     </tr>
