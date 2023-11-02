@@ -149,6 +149,7 @@
     </tr>
 </table>
 Click Button and Download Card are duplicates. Click is called when button is clicked and download is called when file is downloaded - see AB#14384
+&nbsp;
 <br> 
 <table>
   <thead>
