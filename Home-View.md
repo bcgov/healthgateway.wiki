@@ -1,0 +1,214 @@
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_federal_proof</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click_button</td>
+      <td>FederalPVC</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>User</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_all_records</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>Timeline</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_bc_vaccine_card</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>BC Vaccine Card</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_organ_donor_registration</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>User</td>
+      <td>Organ Donor Registration</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_recommendations</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>User</td>
+      <td>Imms Recommendation</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_primarycare</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>External Link</td>
+      <td>User</td>
+      <td>Primary Care</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action/Text</th>
+      <th>Text</th>
+      <th>Actor</th>
+      <th>Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>click</td>
+      <td>home_&lt;quick link dataset&gt;</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
+      <td>User</td>
+      <td>Quick link [&lt;quick link dataset&gt;]</td>
+    </tr>
+  </tbody>
+</table>
