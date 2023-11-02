@@ -38,7 +38,7 @@
     * [Immunization](immunization)
     * [Laboratory](laboratory)
     * [Encounter](encounter)
-    * [Snow Plow Migration](snow-plow-migration)
+    * [Snow Plow](snow-plow)
 
 1. Known Issues
     * [Firefox](Firefox-Issues)
