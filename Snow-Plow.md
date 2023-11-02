@@ -53,7 +53,7 @@
   </tbody>
 </table>
 
-1. <b>Covid19View</b>
+1. <b>Covid19 View</b>
 
 <table>
   <thead>
@@ -104,11 +104,75 @@
       <td>Download</td>
       <td>Document</td>
       <td>COVID Proof</td>
-      <td>Image</td>
+      <td>Image | PDF</td>
       <td>User</td>
     </tr>
 </table>
 
+2. Legacy Dependent Card
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>Download Card</td>
+      <td>Dependent Proof</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>COVID Proof</td>
+      <td>PDF</td>
+      <td>Dependent</td>
+    </tr>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Action</th>
+      <th>Text</th>
+      <th>Dataset</th>
+      <th>Format</th>
+      <th>Actor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Current</td>
+      <td>download_report</td>
+      <td>Dependent Lab PDF</td>
+      <td>n/a</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>New</td>
+      <td>Download</td>
+      <td>Document</td>
+      <td>Lab</td>
+      <td>PDF</td>
+      <td>Dependent</td>
+    </tr>
+</table>
+
+
+
+Do not delete
 <table>
   <thead>
     <tr>
