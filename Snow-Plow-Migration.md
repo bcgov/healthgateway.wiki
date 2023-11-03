@@ -57,52 +57,52 @@ The following documents all current snow plow calls and their corresponding payl
 
 1. [Covid19 View](Covid19-View)
 
-2. [Legacy Dependent Card](Legacy-Dependent-Card)
+1. [Legacy Dependent Card](Legacy-Dependent-Card)
 
-3. [Dependent Dashboard Tab](Dependent-Dashboard-Tab)
+1. [Dependent Dashboard Tab](Dependent-Dashboard-Tab)
 
-4. [Home View](Home-View)
+1. [Home View](Home-View)
 
-5. [Organ Donor Details Card](OrganDonor--Details-Card)
+1. [Organ Donor Details Card](OrganDonor--Details-Card)
 
-6. [BC Cancer Screening Timeline](BC-Cancer-Screening-Timeline)
+1. [BC Cancer Screening Timeline](BC-Cancer-Screening-Timeline)
 
-7. [Clinical Document Timeline](Clinical-Document-Timeline)
+1. [Clinical Document Timeline](Clinical-Document-Timeline)
 
-8. [Covid 19 Test Result Timeline](Covid-19-Test-Result-Timeline)
+1. [Covid 19 Test Result Timeline](Covid-19-Test-Result-Timeline)
 
-9. [Diagnostic Imaging Timeline](Diagnostic-Imaging-Timeline)
+1. [Diagnostic Imaging Timeline](Diagnostic-Imaging-Timeline)
 
-10. [Lab Result Timeline](Lab-Result-Timeline)
+1. [Lab Result Timeline](Lab-Result-Timeline)
 
-11. [Vaccine Card View](Vaccine-Card-View)
+1. [Vaccine Card View](Vaccine-Card-View)
 
-12. [Rating](Rating)
+1. [Rating](Rating)
 
-13. [Immunization Document](Immunization-Document)
+1. [Immunization Document](Immunization-Document)
 
-14. [Recommendation Dialog](Recommendation-Dialog)
+1. [Recommendation Dialog](Recommendation-Dialog)
 
-15. [Export Reports](Export-Reports)
+1. [Export Reports](Export-Reports)
 
-16. [Clinical Document Store](Clinical-Document-Store)
+1. [Clinical Document Store](Clinical-Document-Store)
 
-17. [Health Visit Store](Health-Visit-Store)
+1. [Health Visit Store](Health-Visit-Store)
 
-18. [HospitalVisit Store](Hospital-Visit-Store)
+1. [HospitalVisit Store](Hospital-Visit-Store)
 
-19. [Immunization Store](Immunization-Store)
+1. [Immunization Store](Immunization-Store)
 
-20. [Lab Result Store](Lab-Result-Store)
+1. [Lab Result Store](Lab-Result-Store)
 
-21. [Medication Store](Medication-Store)
+1. [Medication Store](Medication-Store)
 
-22. [Note Store](Note-Store)
+1. [Note Store](Note-Store)
 
-23. [Patient Data Store](Patient-Data-Store)
+1. [Patient Data Store](Patient-Data-Store)
 
-23. [Special Authority Request Store](Special-Authority-Request-Store)
+1. [Special Authority Request Store](Special-Authority-Request-Store)
 
-24. [Admin Covid Card](Admin-Covid-Card)
+1. [Admin Covid Card](Admin-Covid-Card)
 
 
