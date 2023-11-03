@@ -1,73 +1,93 @@
-The following documents all current snow plow calls and their corresponding payloads as well as a mapping between the current call and what it will look like in the new calls.
+## Introduction
 
-**New Payload Definition:**
+The new payload definitions for Snow Plow calls are documented below, and the linked pages provide exact mappings between old events and the new events so the data can be converted.
+
+## New Payload Definitions
+
+### Health Gateway Payloads
 
 <table>
   <thead>
     <tr>
-      <th>Action</th>
-      <th>Text</th>
-      <th colspan="4">Properties</th>
+      <th>action</th>
+      <th>text</th>
+      <th>Additional Properties</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Download</td>
-      <td>Document</td>
-      <td colspan="4">Dataset | Type | Format | Actor</td>
+      <td>"Download"</td>
+      <td>"Document"</td>
+      <td>dataset | type<sup>optional</sup> | format | actor</td>
     </tr>
     <tr>
-      <td>Download</td>
-      <td>Document</td>
-      <td>Dataset | Format | Actor</td>
+      <td>"Download"</td>
+      <td>"Document"</td>
+      <td>type | format | actor</td>
     </tr>
     <tr>
-      <td>Download</td>
-      <td>Export</td>
-      <td>Dataset | Type | Format</td>
+      <td>"Download"</td>
+      <td>"Export"</td>
+      <td>dataset | format | actor</td>
     </tr>
     <tr>
-      <td>Download</td>
-      <td>COVID</td>
-      <td>Type | Format</td>
+      <td>"Load"</td>
+      <td>"Data"</td>
+      <td>dataset</td>
     </tr>
     <tr>
-      <td>Load</td>
-      <td>Data</td>
-      <td>Dataset</td>
+      <td>"Submit"</td>
+      <td>"Rating"</td>
+      <td>rating</td>
     </tr>
     <tr>
-      <td>Request</td>
-      <td>COVID</td>
-      <td>Type</td>
+      <td>"Submit"</td>
+      <td>"Request"</td>
+      <td>type</td>
     </tr>
     <tr>
-      <td>Submit</td>
-      <td>App Rating</td>
-      <td>Rating</td>
+      <td>"View"</td>
+      <td>"Page"</td>
+      <td>url</td>
     </tr>
     <tr>
-      <td>View</td>
-      <td>COVID</td>
-      <td>Page</td>
+      <td>"Visit"</td>
+      <td>"External Link"</td>
+      <td>destination | origin</td>
     </tr>
     <tr>
-      <td>Visit</td>
-      <td>External Link</td>
-      <td>Location</td>
-    </tr>
-    <tr>
-      <td>Visit</td>
-      <td>Internal Link</td>
-      <td>Location | Actor</td>
-    </tr>
-    <tr>
-      <td>Admin</td>
-      <td>COVID</td>
-      <td>Request</td>
+      <td>"Visit"</td>
+      <td>"Internal Link"</td>
+      <td>destination | origin</td>
     </tr>
   </tbody>
 </table>
+
+### Health Gateway Admin Payloads
+
+<table>
+  <thead>
+    <tr>
+      <th>action</td>
+      <td>text</th>
+      <th>Additional Properties</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>"Mail"</td>
+      <td>"Document"</td>
+      <td>type</td>
+    </tr>
+    <tr>
+      <td>"Print"</td>
+      <td>"Document"</td>
+      <td>type</td>
+    </tr>
+  </tbody>
+</table>
+
+## Specific Mappings
 
 1. [Covid19 View](Covid19-View)
 
@@ -118,5 +138,3 @@ The following documents all current snow plow calls and their corresponding payl
 1. [Special Authority Request Store](Special-Authority-Request-Store)
 
 1. [Admin Covid Card](Admin-Covid-Card)
-
-
