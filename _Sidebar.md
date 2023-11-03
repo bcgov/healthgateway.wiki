@@ -1,57 +1,62 @@
 # [Home](Home)
 
-1\. [Architecture and Design](Architecture)
+1. [Onboarding](Onboarding)
 
-* [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)
+1. [Architecture and Design](Architecture)
 
-2\. Developer Standard and Processes
+   * [PHSA CDC Lab Services Integration](PHSA-CDC-Lab-Services-Integration)
 
-* [Defect Management](defectmgmt)
-* [Coding Standards](standards)
-* [Testing Standards](Testing-Standards)
-* [Git Workflow](gitworkflow)
-* [PR Review Guidance](prguidance)
-* [Static Analysis](sonarcloud)
+1. Developer Standard and Processes
 
-3\. Workstation Setup
+   * [Defect Management](defectmgmt)
+   * [Coding Standards](standards)
+   * [Testing Standards](Testing-Standards)
+   * [Git Workflow](gitworkflow)
+   * [PR Review Guidance](prguidance)
+   * [Static Analysis](sonarcloud)
 
-* [Windows](Windows)
-* [Mac](Mac)
-* [Linux](Linux)
+1. Workstation Setup
 
-4\. IDE Configuration
+   * [Windows](Windows)
+   * [Mac](Mac)
+   * [Linux](Linux)
 
-* [JetBrains Rider](rider)
-* [VS 2022 Win](vswin)
-* [VS 2022 Mac](vsmac)
-* [VS Code](vscode)
+1. IDE Configuration
 
-5\. [General Setup](Configuration)
+   * [JetBrains Rider](rider)
+   * [VS 2022 Win](vswin)
+   * [VS 2022 Mac](vsmac)
+   * [VS Code](vscode)
 
-6\. Application Config
+1. [General Setup](Configuration)
 
-* [WebClient](webclient)
-* [Medication](medication)
-* [Encounter](encounter)
-* [Laboratory](laboratory)
-* [Immunization](immunization)
-* [Patient](patient)
-* [JobScheduler](jobscheduler)
-* [AdminWebClient](adminwebclient)
+1. Application Config
 
-7\. RedHat SSO Authorization Server
+   * [WebClient](webclient)
+   * [Medication](medication)
+   * [Encounter](encounter)
+   * [Laboratory](laboratory)
+   * [Immunization](immunization)
+   * [Patient](patient)
+   * [JobScheduler](jobscheduler)
+   * [AdminWebClient](adminwebclient)
 
-* [Keycloak Configuration](Keycloak-Configuration)
+1. RedHat SSO Authorization Server
 
-8\. Known Issues
-* [Firefox](Firefox-Issues)
+   * [Keycloak Configuration](Keycloak-Configuration)
 
-9\. [Vue Composition API Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vue-Composition-API-Migration-Guide)
+1. Known Issues
 
-10\. [Vuetify Migration Guide](https://github.com/bcgov/healthgateway/wiki/Vuetify-Migration-Guide)
+   * [Firefox](Firefox-Issues)
 
-11\. [Pinia Migration Guide](https://github.com/bcgov/healthgateway/wiki/Pinia-Migration-Guide)
+1. [Vue Composition API Migration Guide](Vue-Composition-API-Migration-Guide)
 
-12\. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
+1. [Vuetify Migration Guide](Vuetify-Migration-Guide)
 
-* [Adding datasets](https://github.com/bcgov/healthgateway/wiki/Adding-new-datasets)
+1. [Pinia Migration Guide](Pinia-Migration-Guide)
+
+1. [Task recipes](Task-Recipes)
+
+   * [Adding datasets](Adding-new-datasets)
+
+1. [Snow Plow Event Mapping](snow-plow-event-mapping)
