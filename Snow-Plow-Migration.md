@@ -3,53 +3,65 @@ The following documents all current snow plow calls and their corresponding payl
 <table>
   <thead>
     <tr>
-      <th>Action/Text</th>
+      <th>Action</th>
+      <th>Text</th>
       <th colspan="4">Properties</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Download/Document</td>
+      <td>Download</td>
+      <td>Document</td>
       <td colspan="4">Dataset | Type | Format | Actor</td>
     </tr>
     <tr>
-      <td>Download/Document</td>
+      <td>Download</td>
+      <td>Document</td>
       <td>Dataset | Format | Actor</td>
     </tr>
     <tr>
-      <td>Download/Export</td>
+      <td>Download</td>
+      <td>Export</td>
       <td>Dataset | Type | Format</td>
     </tr>
     <tr>
-      <td>Download/COVID</td>
+      <td>Download</td>
+      <td>COVID</td>
       <td>Type | Format</td>
     </tr>
     <tr>
-      <td>Load/Data</td>
+      <td>Load</td>
+      <td>Data</td>
       <td>Dataset</td>
     </tr>
     <tr>
-      <td>Request/COVID</td>
+      <td>Request</td>
+      <td>COVID</td>
       <td>Type</td>
     </tr>
     <tr>
-      <td>Submit/App Rating</td>
+      <td>Submit</td>
+      <td>App Rating</td>
       <td>Rating</td>
     </tr>
     <tr>
-      <td>View/COVID</td>
+      <td>View</td>
+      <td>COVID</td>
       <td>Page</td>
     </tr>
     <tr>
-      <td>Visit/External Link</td>
+      <td>Visit</td>
+      <td>External Link</td>
       <td>Location</td>
     </tr>
     <tr>
-      <td>Visit/Internal Link</td>
+      <td>Visit</td>
+      <td>Internal Link</td>
       <td>Location | Actor</td>
     </tr>
     <tr>
-      <td>Admin/COVID</td>
+      <td>Admin</td>
+      <td>COVID</td>
       <td>Request</td>
     </tr>
   </tbody>
