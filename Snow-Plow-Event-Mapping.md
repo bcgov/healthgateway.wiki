@@ -138,3 +138,21 @@ The new payload definitions for Snow Plow calls are documented below, and the li
 1. [Special Authority Request Store](Special-Authority-Request-Store)
 
 1. [Admin Covid Card](Admin-Covid-Card)
+
+## Datasets
+
+References to "\<dataset\>" in the mappings correspond to the following entries.
+
+| Current Value | New Value |
+| --- | --- |
+| BC Cancer Screening | BC Cancer |
+| COVID-19 Test | COVID-19 Tests |
+| Diagnostic Imaging Exams | Imaging Reports |
+| Immunization | Immunizations |
+| Laboratory Tests | Lab Results |
+| Medication | Medications |
+| _Clinical Documents_ | _Clinical Documents_ |
+| _Health Visits_ | _Health Visits_ |
+| _Hospital Visits_ | _Hospital Visits_ |
+| _Notes_ | _Notes_ |
+| _Special Authority Requests_ | _Special Authority Requests_ |
