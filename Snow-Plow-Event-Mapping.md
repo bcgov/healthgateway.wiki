@@ -141,18 +141,18 @@ The new payload definitions for Snow Plow calls are documented below, and the li
 
 ## Datasets
 
-References to "\<dataset\>" in the mappings correspond to the following entries.
+References to "\<dataset\>" in the mappings correspond to the following entries. The values are changing to be more presentable.
 
 | Current Value | New Value |
 | --- | --- |
-| BC Cancer Screening | BC Cancer |
-| COVID-19 Test | COVID-19 Tests |
-| Diagnostic Imaging Exams | Imaging Reports |
-| Immunization | Immunizations |
-| Laboratory Tests | Lab Results |
-| Medication | Medications |
-| _Clinical Documents_ | _Clinical Documents_ |
-| _Health Visits_ | _Health Visits_ |
-| _Hospital Visits_ | _Hospital Visits_ |
-| _Notes_ | _Notes_ |
-| _Special Authority Requests_ | _Special Authority Requests_ |
+| bc_cancer_screening | BC Cancer |
+| document | Clinical Documents |
+| covid_test | COVID-19 Tests |
+| health_visits | Health Visits |
+| hospital_visits | Hospital Visits |
+| diagnostic_imaging | Imaging Reports |
+| immunizations | Immunizations |
+| lab_results | Lab Results |
+| my_notes | Notes |
+| medications | Medications |
+| special_authority | Special Authority Requests |
