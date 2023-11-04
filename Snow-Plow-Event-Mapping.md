@@ -1,147 +1,79 @@
 ## Introduction
 
-The new payload definitions for Snow Plow calls are documented below, and the linked pages provide exact mappings between old events and the new events so the data can be converted.
+This page documents the new payload definitions for Snow Plow calls and mappings to convert each event to the new format.
 
 ## New Payload Definitions
 
 ### Health Gateway Payloads
 
-<table>
-  <thead>
-    <tr>
-      <th>action</th>
-      <th>text</th>
-      <th>Additional Properties</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>"Download"</td>
-      <td>"Document"</td>
-      <td>dataset | type<sup>optional</sup> | format | actor</td>
-    </tr>
-    <tr>
-      <td>"Download"</td>
-      <td>"Document"</td>
-      <td>type | format | actor</td>
-    </tr>
-    <tr>
-      <td>"Download"</td>
-      <td>"Export"</td>
-      <td>dataset | format | actor</td>
-    </tr>
-    <tr>
-      <td>"Load"</td>
-      <td>"Data"</td>
-      <td>dataset</td>
-    </tr>
-    <tr>
-      <td>"Submit"</td>
-      <td>"Rating"</td>
-      <td>rating</td>
-    </tr>
-    <tr>
-      <td>"Submit"</td>
-      <td>"Request"</td>
-      <td>type</td>
-    </tr>
-    <tr>
-      <td>"View"</td>
-      <td>"Page"</td>
-      <td>url</td>
-    </tr>
-    <tr>
-      <td>"Visit"</td>
-      <td>"External Link"</td>
-      <td>destination | origin</td>
-    </tr>
-    <tr>
-      <td>"Visit"</td>
-      <td>"Internal Link"</td>
-      <td>destination | origin</td>
-    </tr>
-  </tbody>
-</table>
+| Action | Text | Additional Properties |
+| --- | --- | --- |
+| "Download" | "Document" | dataset \| type<sup>optional</sup> \| format \| actor |
+| "Download" | "Document" | type \| format \| actor |
+| "Download" | "Export" | dataset \| format \| actor |
+| "Load" | "Data" | dataset |
+| "Submit" | "Rating" | rating |
+| "Submit" | "Request" | type |
+| "View" | "Page" | url |
+| "Visit" | "External Link" | destination \| origin |
+| "Visit" | "Internal Link" | destination \| origin |
 
 ### Health Gateway Admin Payloads
 
-<table>
-  <thead>
-    <tr>
-      <th>action</td>
-      <td>text</th>
-      <th>Additional Properties</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>"Mail"</td>
-      <td>"Document"</td>
-      <td>type</td>
-    </tr>
-    <tr>
-      <td>"Print"</td>
-      <td>"Document"</td>
-      <td>type</td>
-    </tr>
-  </tbody>
-</table>
+| Action | Text | Additional Properties |
+| --- | --- | --- |
+| "Mail" | "Document" | type |
+| "Print" | "Document" | type |
 
 ## Specific Mappings
 
-1. [Covid19 View](Covid19-View)
+| Current Action | Current Text | New Action | New Text | Additional Properties |
+| --- | --- | --- | --- | --- |
+| "view_card" | "COVID Card" | "Visit" | "Page" | url: "/covid19" |
+| "download_card" | "COVID Card Image" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "Image", actor: "User" |
+| "download_card" | "COVID Card PDF" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
+| "Click Button" | "Dependent Proof" |  |  |  |
+| "Download Card" | "Dependent Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Dependent" |
+| "download_report" | "Dependent Lab PDF" | "Download" | "Document" | dataset: "Lab Results", format: "PDF", actor: "Dependent" |
+| "download_report" | "Dependent Clinical Doc" | "Download" | "Document" | dataset: "Clinical Documents", format: "PDF", actor: "Dependent" |
+| "click" | "dependent_all_records" | "Visit" | "Internal Link" | destination: "Timeline", origin: "Dependents" |
+| "click" | "dependent_recommendations" | "Visit" | "Internal Link" | destination: "Immunization Recommendations Dialog", origin: "Dependents" |
+| "click_button" | "Dependent_Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Dependent" |
+| "click" | "home_federal_proof" |  |  |  |
+| "click_button" | "FederalPVC" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
+| "click" | "home_all_records" | "Visit" | "Internal Link" | destination: "Timeline", origin: "Home" |
+| "click" | "home_bc_vaccine_card" | "Visit" | "Internal Link" | destination: "BC Vaccine Card", origin: "Home" |
+| "click" | "home_organ_donor_registration" | "Visit" | "Internal Link" | destination: "Organ Donor Registration", origin: "Home" |
+| "click" | "home_recommendations" | "Visit" | "Internal Link" | destination: "Immunization Recommendations Dialog", origin: "Home" |
+| "click" | "home_primarycare" | "Visit" | "External Link" | destination: "Primary Care", origin: "Home" |
+| "click" | "home_\<dataset\>" | "Visit" | "Internal Link" | destination: "\<dataset\> Timeline", origin: "Home" |
+| "download_report" | "Organ Donor" | "Download" | "Document" | type: "Organ Donor Registration", format: "PDF", actor: "User" |
+| "download_report" | "BC Cancer Result PDF" | "Download" | "Document" | dataset: "BC Cancer", type: "Result", format: "PDF", actor: "User" |
+| "download_report" | "BC Cancer Screening PDF" | "Download" | "Document" | dataset: "BC Cancer", type: "Recall", format: "PDF", actor: "User" |
+| "download_report" | "Clinical Document PDF" | "Download" | "Document" | dataset: "Clinical Documents", format: "PDF", actor: "User" |
+| "download_report" | "COVID Test PDF" | "Download" | "Document" | dataset: "COVID‑19 Tests", format: "PDF", actor: "User" |
+| "download_report" | "Diagnostic Imaging PDF" | "Download" | "Document" | dataset: "Imaging Reports", format: "PDF", actor: "User" |
+| "download_report" | "Laboratory Report PDF" | "Download" | "Document" | dataset: "Lab Results", format: "PDF", actor: "User" |
+| "view_qr" | "vaxcard" | "Submit" | "Request" | type: "Public COVID-19 Proof of Vaccination" |
+| "save_qr" | "vaxcard" | "Download" | "Document" | type: "Public COVID-19 Proof of Vaccination", format: "Image", actor: "User" |
+| "download_card" | "Public COVID Card PDF" | "Download" | "Document" | type: "Public COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
+| "submit_app_rating" | "skip" \| "1" \| "2" \| "3" \| "4" \| "5" | "Submit" | "App Rating" | rating: "skip" \| "1" \| "2" \| "3" \| "4" \| "5" |
+| "click" | "public_health_page" | "Visit" | "External Link" | destination: "Public Health Immunization Schedule", origin: "Exports" |
+| "click" | "bc_gov_imms" | "Visit" | "External Link" | destination: "BC Gov Immunizations", origin: "Exports" |
+| "click" | "bookvaccine" | "Visit" | "External Link" | destination: "Book a Vaccine", origin: "Immunization Recommendations Dialog" |
+| "download_report" | "\<dataset\> (\<format\>)" | "Download" | "Export" | dataset: "\<dataset\>", format: "CSV" \| "PDF" \| "XLSX", actor: "User" |
+| "download_report" | "Dependent_\<dataset\> (\<format\>)" | "Download" | "Export" | dataset: "\<dataset\>", format: "CSV" \| "PDF" \| "XLSX", actor: "Dependent" |
+| "load_data" | "\<dataset\>" | "Load" | "Data" | dataset: "\<dataset\>" |
+| "click_button" | "mail proof" | "Mail" | "Document" | type: "COVID-19 Proof of Vaccination" |
+| "click_button" | "print proof" | "Print" | "Document" | type: "COVID-19 Proof of Vaccination" |
 
-1. [Legacy Dependent Card](Legacy-Dependent-Card)
+### Notes
 
-1. [Dependent Dashboard Tab](Dependent-Dashboard-Tab)
+Two events are listed with no mapping provided. Each of these events track the same information as the event that immediately follows it in the table, so they do not provide significant value. The events will no longer be issued and the associated data can be removed, since it is already being captured.
 
-1. [Home View](Home-View)
+### Datasets
 
-1. [Organ Donor Details Card](OrganDonor--Details-Card)
-
-1. [BC Cancer Screening Timeline](BC-Cancer-Screening-Timeline)
-
-1. [Clinical Document Timeline](Clinical-Document-Timeline)
-
-1. [Covid 19 Test Result Timeline](Covid-19-Test-Result-Timeline)
-
-1. [Diagnostic Imaging Timeline](Diagnostic-Imaging-Timeline)
-
-1. [Lab Result Timeline](Lab-Result-Timeline)
-
-1. [Vaccine Card View](Vaccine-Card-View)
-
-1. [Rating](Rating)
-
-1. [Immunization Document](Immunization-Document)
-
-1. [Recommendation Dialog](Recommendation-Dialog)
-
-1. [Export Reports](Export-Reports)
-
-1. [Clinical Document Store](Clinical-Document-Store)
-
-1. [Health Visit Store](Health-Visit-Store)
-
-1. [HospitalVisit Store](Hospital-Visit-Store)
-
-1. [Immunization Store](Immunization-Store)
-
-1. [Lab Result Store](Lab-Result-Store)
-
-1. [Medication Store](Medication-Store)
-
-1. [Note Store](Note-Store)
-
-1. [Patient Data Store](Patient-Data-Store)
-
-1. [Special Authority Request Store](Special-Authority-Request-Store)
-
-1. [Admin Covid Card](Admin-Covid-Card)
-
-## Datasets
-
-References to "\<dataset\>" in the mappings correspond to the following entries. The values are changing to be more presentable.
+References to \<dataset\> in the mappings correspond to the following values. The current values should be mapped to the more-presentable new values.
 
 | Current Value | New Value |
 | --- | --- |
@@ -156,3 +88,13 @@ References to "\<dataset\>" in the mappings correspond to the following entries.
 | my_notes | Notes |
 | medications | Medications |
 | special_authority | Special Authority Requests |
+
+### Formats
+
+References to \<format\> in the mappings correspond to the following values.
+
+| Value |
+| --- |
+| CSV |
+| XLSX |
+| PDF |
