@@ -33,12 +33,12 @@ This page documents the new payload definitions for Snow Plow calls and mappings
 | "download_card" | "COVID Card Image" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "Image", actor: "User" |
 | "download_card" | "COVID Card PDF" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
 | "Click Button" | "Dependent Proof" |  |  |  |
-| "Download Card" | "Dependent Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Dependent" |
-| "download_report" | "Dependent Lab PDF" | "Download" | "Document" | dataset: "Lab Results", format: "PDF", actor: "Dependent" |
-| "download_report" | "Dependent Clinical Doc" | "Download" | "Document" | dataset: "Clinical Documents", format: "PDF", actor: "Dependent" |
+| "Download Card" | "Dependent Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Guardian" |
+| "download_report" | "Dependent Lab PDF" | "Download" | "Document" | dataset: "Lab Results", format: "PDF", actor: "Guardian" |
+| "download_report" | "Dependent Clinical Doc" | "Download" | "Document" | dataset: "Clinical Documents", format: "PDF", actor: "Guardian" |
 | "click" | "dependent_all_records" | "Visit" | "Internal Link" | destination: "Timeline", origin: "Dependents" |
 | "click" | "dependent_recommendations" | "Visit" | "Internal Link" | destination: "Immunization Recommendations Dialog", origin: "Dependents" |
-| "click_button" | "Dependent_Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Dependent" |
+| "click_button" | "Dependent_Proof" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Guardian" |
 | "click" | "home_federal_proof" |  |  |  |
 | "click_button" | "FederalPVC" | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
 | "click" | "home_all_records" | "Visit" | "Internal Link" | destination: "Timeline", origin: "Home" |
@@ -62,7 +62,7 @@ This page documents the new payload definitions for Snow Plow calls and mappings
 | "click" | "bc_gov_imms" | "Visit" | "External Link" | destination: "BC Gov Immunizations", origin: "Exports" |
 | "click" | "bookvaccine" | "Visit" | "External Link" | destination: "Book a Vaccine", origin: "Immunization Recommendations Dialog" |
 | "download_report" | "\<dataset\> (\<format\>)" | "Download" | "Export" | dataset: "\<dataset\>", format: "CSV" \| "PDF" \| "XLSX", actor: "User" |
-| "download_report" | "Dependent_\<dataset\> (\<format\>)" | "Download" | "Export" | dataset: "\<dataset\>", format: "CSV" \| "PDF" \| "XLSX", actor: "Dependent" |
+| "download_report" | "Dependent_\<dataset\> (\<format\>)" | "Download" | "Export" | dataset: "\<dataset\>", format: "CSV" \| "PDF" \| "XLSX", actor: "Guardian" |
 | "load_data" | "\<dataset\>" | "Load" | "Data" | dataset: "\<dataset\>" |
 | "click_button" | "mail proof" | "Mail" | "Document" | type: "COVID-19 Proof of Vaccination" |
 | "click_button" | "print proof" | "Print" | "Document" | type: "COVID-19 Proof of Vaccination" |
