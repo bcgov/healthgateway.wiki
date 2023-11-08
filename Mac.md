@@ -2,9 +2,8 @@
 
 ## Requirements
 
-* MacOS Catalina
-* i7 or higher processor and 16GB of RAM.
-* On an Apple Silicon Mac you will need to install Rosetta 2.
+* macOS Sonoma
+* Preferred ARM Processor or i7 higher processor and 16GB of RAM.
 
 ## Software Install
 
@@ -160,21 +159,10 @@ Configure iTerm to use Cascadia Code font and ligatures by
 * Check Use Ligatures
 * Close settings and restart iTerm
 
-#### Visual Studio
+#### JetBrains Rider
 
 ```bash
-brew tap homebrew/cask-versions
-brew install --cask visual-studio
-```
-
-Enter your password as required.
-
-As of Nov 3, 2021 node and npm are not in the path for Visual Studio.  The simplest approach is to symlink node and npm under /usr/local/bin
-
-```bash
-cd /usr/local/bin
-sudo ln -sf /opt/homebrew/bin/node
-sudo ln -sf /opt/homebrew/bin/npm
+ brew install --cask rider
 ```
 
 #### Go and Powerline Go (optional)
