@@ -25,7 +25,6 @@
 1. IDE Configuration
      * [JetBrains Rider](rider)
      * [Visual Studio 2022 - Windows](vswin)
-     * [Visual Studio 2022 - Mac](vsmac)
      * [VS Code](vscode)
 
 1. Applications Overview and Configuration
