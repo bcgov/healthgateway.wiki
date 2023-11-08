@@ -25,7 +25,6 @@
 
    * [JetBrains Rider](rider)
    * [VS 2022 Win](vswin)
-   * [VS 2022 Mac](vsmac)
    * [VS Code](vscode)
 
 1. [General Setup](Configuration)
