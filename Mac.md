@@ -3,9 +3,12 @@
 ## Requirements
 
 * macOS Sonoma
-* Preferred ARM Processor or i7 higher processor and 16GB of RAM.
+* Preferred M1 or higher.
+
+Intel Macs and older versions of macOS have worked fine in the past but these instructions may be outdated.
 
 ## Software Install
+
 
 * Xcode, Homebrew, and Bash
 * Chrome
@@ -34,19 +37,18 @@ Once complete, execute the following commands in the same terminal window:
 ```console
 brew install bash
 ```
-
-On an Intel Mac, run the following
-
-```console
-echo '/usr/local/bin/bash' | sudo tee -a /etc/shells;
-chsh -s /usr/local/bin/bash
-```
-
-On an Apple Silicon Mac, run the following
+Apple Silicon Mac, run the following
 
 ```console
 echo '/opt/homebrew/bin/bash' | sudo tee -a /etc/shells;
 chsh -s /opt/homebrew/bin/bash
+```
+
+Intel Mac, run the following
+
+```console
+echo '/usr/local/bin/bash' | sudo tee -a /etc/shells;
+chsh -s /usr/local/bin/bash
 ```
 
 ### Chrome
