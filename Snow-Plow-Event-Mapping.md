@@ -12,7 +12,7 @@ This page documents the new payload definitions for Snow Plow calls and mappings
 | "Download" | "Document" | type \| format \| actor |
 | "Download" | "Export" | dataset \| format \| actor |
 | "Load" | "Data" | dataset |
-| "Submit" | "Rating" | rating |
+| "Submit" | "App Rating" | rating |
 | "Submit" | "Request" | type |
 | "View" | "Page" | url |
 | "Visit" | "External Link" | destination \| origin |
