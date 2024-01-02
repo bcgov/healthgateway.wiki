@@ -49,6 +49,8 @@ restart-computer
 
 After the computer reboots, wait for Docker to start and walk through or skip the tutoria: "Get Started With Docker" which will open automatically.
 
+If you have previously installed `wsl` with a pre-existing Linux distro you can now swap its WSL version with the commands found [here](https://learn.microsoft.com/en-us/windows/wsl/install#upgrade-version-from-wsl-1-to-wsl-2), this may will be required for the correct installation and running of tools such as homebrew and the OpenShift-cli tool. If you are having any issue with commands returning a "Bad Address" error this may solve your issue.
+
 ### Install VS Code
 
 Open a Windows PowerShell as an Administrator and execute the following:
