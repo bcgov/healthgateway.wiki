@@ -50,4 +50,5 @@
 1. [Task recipes](https://github.com/bcgov/healthgateway/wiki/Task-Recipes)
     * [Adding datasets](Adding-New-Datasets)
 
-1. [Snow Plow Event Mapping](snow-plow-event-mapping)
+1. [GDX Analytics Events](GDX-Analytics-Events)
+    * [Snow Plow Event Mapping](snow-plow-event-mapping)
