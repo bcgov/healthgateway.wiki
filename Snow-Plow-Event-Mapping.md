@@ -1,29 +1,6 @@
 ## Introduction
 
-This page documents the new payload definitions for Snow Plow calls and mappings to convert each event to the new format.
-
-## New Payload Definitions
-
-### Health Gateway Payloads
-
-| Action | Text | Additional Properties |
-| --- | --- | --- |
-| "Download" | "Document" | dataset \| type<sup>optional</sup> \| format \| actor |
-| "Download" | "Document" | type \| format \| actor |
-| "Download" | "Export" | dataset \| format \| actor |
-| "Load" | "Data" | dataset |
-| "Submit" | "App Rating" | rating |
-| "Submit" | "Request" | type |
-| "View" | "Page" | url |
-| "Visit" | "External Link" | destination \| origin |
-| "Visit" | "Internal Link" | destination \| origin |
-
-### Health Gateway Admin Payloads
-
-| Action | Text | Additional Properties |
-| --- | --- | --- |
-| "Mail" | "Document" | type |
-| "Print" | "Document" | type |
+This page documents mappings to convert each of the original Snow Plow events to the new format. The new format and events are documented at [GDX Analytics Events](GDX-Analytics-Events).
 
 ## Specific Mappings
 
@@ -73,7 +50,7 @@ Two events are listed with no mapping provided. Each of these events track the s
 
 ### Datasets
 
-References to \<dataset\> in the mappings correspond to the following values. The current values should be mapped to the more-presentable new values.
+References to `<dataset>` in the mappings correspond to the following values. The current values should be mapped to the more-presentable new values.
 
 | Current Value | New Value |
 | --- | --- |
