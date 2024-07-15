@@ -56,6 +56,7 @@ All events include an action and text. Additional properties are included depend
 | "Visit" | "Internal Link" | destination: "Immunization Recommendations Dialog", origin: "Dependents" |
 | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "Guardian" |
 | "Download" | "Document" | type: "COVID-19 Proof of Vaccination", format: "PDF", actor: "User" |
+| "Visit" | "External Link" | destination: "Health Gateway Beta", origin: "Home" |
 | "Visit" | "Internal Link" | destination: "Timeline", origin: "Home" |
 | "Visit" | "Internal Link" | destination: "BC Vaccine Card", origin: "Home" |
 | "Visit" | "Internal Link" | destination: "Organ Donor Registration", origin: "Home" |
