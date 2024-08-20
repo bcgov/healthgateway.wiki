@@ -11,7 +11,7 @@ Check the expiry of the EMPI cert:
 ### Redis
 
 Flush the Redis cluster from any node in the cluster:
-1. Go to Redis pod.
+1. Go to a Redis pod.
 ```console
 oc get pods
 oc rsh <redis-pod-name> Example: dev-redis-0
