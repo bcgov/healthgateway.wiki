@@ -17,11 +17,11 @@ Flush the Redis cluster from any node in the cluster:
 ```
 2. Go to a Redis pod.
 ```console
- oc rsh <redis-pod-name> Example: dev-redis-0
+ oc rsh <redis-pod-name>
 ```
 3. Look up port for redis pod.
 ```console
- oc describe pod <redis-pod-name> Example: dev-redis-0
+ oc describe pod <redis-pod-name>
 ```
 4. Enter command to flush cache.
 ```console
