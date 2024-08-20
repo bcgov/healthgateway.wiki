@@ -11,6 +11,12 @@ Check the expiry of the EMPI cert:
 ### Redis
 
 Flush the Redis cluster from any node in the cluster:
+1. Go to Redis pod.
 ```console
-redis-cli -c --cluster call $REDIS_SERVICE_HOST:$REDIS_SERVICE_PORT flushall --cluster-only-masters
+oc get pods
+oc rsh <redis-pod-name> Example: dev-redis-0
+```
+2. Enter command to flush cache.
+```console
+redis-cli -h $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '1p') -p $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '2p') flushall
 ```
