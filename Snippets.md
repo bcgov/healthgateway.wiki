@@ -19,9 +19,13 @@ Flush the Redis cluster from any node in the cluster:
 ```console
  oc describe pod <redis-pod-name>
 ```
-3. Enter command to flush cache.
+3. Go to a Redis pod.
+```console
+ oc rsh <redis-pod-name>
+
+4. Enter command to flush cache.
 ```console
  redis-cli -h $(redis-cli -p <sentinal-port-number> --raw sentinel get-master-addr-by-name healthgateway | sed -n '1p') -p $(redis-cli - p <sentinal-port-number> --raw sentinel get-master-addr-by-name healthgateway | sed -n '2p') flush
 ```
 
-Example: redis-cli -h $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '1p') -p $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '2p') FLUSHALL
+
