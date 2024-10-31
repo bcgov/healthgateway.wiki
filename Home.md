@@ -10,6 +10,7 @@
 1. Developer Standards
     * [Defect Management](defectmgmt)
     * [Coding Standards](standards)
+    * [Logging Principles](Logging-Principles)
     * [Testing Standards](Testing-Standards)
     * [Git Workflow](gitworkflow)
     * [PR Review Guidance](PRguidance)
