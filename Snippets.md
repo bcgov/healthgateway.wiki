@@ -28,6 +28,6 @@ Flush the Redis cluster from any node in the cluster:
  redis-cli -h $(redis-cli -p <sentinal-port-number> --raw sentinel get-master-addr-by-name healthgateway | sed -n '1p') -p $(redis-cli - p <sentinal-port-number> --raw sentinel get-master-addr-by-name healthgateway | sed -n '2p') FLUSHALL
 ```
 Example: redis-cli -h $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '1p') -p $(redis-cli -p 26379 --raw sentinel get-master-addr-by-name healthgateway | sed -n '2p') FLUSHALL
-```
+
 
 
